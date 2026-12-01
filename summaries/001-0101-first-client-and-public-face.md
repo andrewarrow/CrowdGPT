@@ -225,34 +225,16 @@ batch has no updater or evidence that 1000 is an independently verified total.
 The README's `crowdgpt.py` commands and its architecture-document links also
 still point to files absent from the tree.
 
-## #101: A standalone public website appears
+## #101: The beginning of a website rollout
 
-**August 21, 17:36 — `eabcf92` (`Add files via upload`).** This is the second
-large source addition and gets its own summary. The generic commit message
-hides 639 new lines across three files: a 545-line `res/index.html` and black
-and white SVG logos. No Python source changes.
+**August 21, 17:36 — `eabcf92` (`Add files via upload`).** This upload adds
+`res/index.html` and two SVG logos. The next pass establishes that its move to
+`docs/`, domain setup, badge corrections, and immediate follow-ups belong to
+one rollout spanning **#101–#118**. Read the canonical combined account in
+[the second chapter](0102-0201-crowdv1-and-changing-data-paths.md).
 
-The HTML is a complete static landing page with embedded CSS and JavaScript.
-Its headline is “Every device. One AI.” It introduces the project, explains
-reasons to contribute, provides a terminal-style quickstart, and links to the
-repository and documentation. The branding is now `CrowdGPT.net`, with a
-`v0.1-beta` label.
-
-There is real presentation behavior here: a light/dark toggle persisted in
-local storage, matching logo changes, scroll-triggered reveals, animated
-counters, and responsive layouts. The page references Google Fonts but has no
-package/build setup in this commit.
-
-**Separate the presentation from evidence of a running network.** The “1B+”
-parameter counter, zero datacenters, 100% open source, infinity scalability,
-RTX 4090/shard #1284 terminal output, and “network healthy” footer are literal
-values in the HTML. Its JavaScript does not fetch training telemetry. There is
-no model change here that establishes a billion-parameter configuration. The
-quickstart again uses the absent `crowdgpt.py`, and “Read the paper” points to
-the still-absent `docs/ARCHITECTURE.md`.
-
-This is the repository's first committed standalone website source. Its
-presence does not establish when or whether that site was deployed.
+The original stopping snapshot below remains a dated description of #101.
+Its ledger entry stays in the first ledger and is not counted again.
 
 ## Where this first chapter leaves the project
 
