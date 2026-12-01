@@ -1,0 +1,101 @@
+ordinal	sha	author_date	author	subject	tree_sha	changed_paths	summary_group
+302	bb11592a19d2494165349189ef1d94890e8969b0	2026-09-26T19:31:34+02:00	Vxtzq	Update labels and descriptions in index.html	cc81287bb717566e61a4c01f88a0d5bc8373edc0	M: docs/index.html	v04-followthrough
+303	c4c3d96ee4408ccb03e3562cc4da06c496b83859	2026-09-26T19:37:21+02:00	Vxtzq	Update hero heading in index.html	c8f31405f04f8e688d5dbce710a0f94b5d6b706d	M: docs/index.html	v04-followthrough
+304	4f7194883e6f02ee39346e3bd337880dfe3d179d	2026-09-26T19:38:46+02:00	Vxtzq	Update index.html	ed749b7a048410f5faea52da8b0681759bcfc100	M: docs/index.html	v04-followthrough
+305	6787440e3c84dbad3923dea8e39a54d7d7c4827a	2026-09-26T19:55:29+02:00	Vxtzq	Update index.html	613703f622eadd76bcd000fdb4b14dfee314ac4f	M: docs/index.html	v04-followthrough
+306	fedfed856bd8202ac67fe5fdac44edfc6481f9d0	2026-09-26T19:56:42+02:00	Vxtzq	Update hero heading in index.html	8b76bdc2c94cb1f70585c0ea9d521f52caf4b191	M: docs/index.html	v04-followthrough
+307	64fbb4efc0360692456996f85c3519dd5ed8bdfe	2026-09-26T19:57:58+02:00	Vxtzq	Update index.html	6203fd645d04a487112ff5d1298d6b9d8c84b02a	M: docs/index.html	v04-followthrough
+308	62ba9780b4ebdb20d29966950ac51ccc3be5bfaf	2026-09-26T19:59:46+02:00	Vxtzq	Change header from 'The Federated Protocol' to 'How it works'	a68292c7451c549f10343fe7f98aff8cbe7e0d0f	M: docs/index.html	v04-followthrough
+309	e466caced3864e8855f1c192cd8c2ead15f0cb0c	2026-09-26T20:00:16+02:00	Vxtzq	Update index.html	86ada79398ed87fd3df85c8c4564d756b36928b9	M: docs/index.html	v04-followthrough
+310	d0832ef8244eb83dec4182a4c7ec5d75350beece	2026-09-26T21:23:19+02:00	Vxtzq	Update index.html	e3c04248a758e1f80edca854e0de6598640c4a42	M: docs/index.html	v04-followthrough
+311	c2ea3f458b7b73d9c434681e50e9879510b93d16	2026-09-26T21:26:31+02:00	Vxtzq	Update index.html	d202f478d5314e5dcc2be9038bcaa0c13b2b272f	M: docs/index.html	v04-followthrough
+312	58f9b295f0e02ec0807ad15b6c1a61912037d9c7	2026-09-26T21:33:25+02:00	Vxtzq	Update index.html	0d0c0cf93a95ef6c1fe75f0832fbb06bb63c8b46	M: docs/index.html	v04-followthrough
+313	ab87202c6131f91e9d2a44a0f6c92804b2c6dd48	2026-09-26T21:35:51+02:00	Vxtzq	Simplify AI description in index.html	8b5509bdb78a972fc3a23b656b2f11a558616046	M: docs/index.html	v04-followthrough
+314	9f4216841cd3fe81871424a7c82feba043d6c8c6	2026-09-26T21:37:15+02:00	Vxtzq	Update heading for 'How it works' section	8c2709f86916716dab53fc6650d7a9a788459e5d	M: docs/index.html	v04-followthrough
+315	f044adf249efda583753dc75624389337241a3af	2026-09-26T21:54:15+02:00	Vxtzq	Add files via upload	8bbc7677437986adee496da16e0458f55ffb10ea	A: docs/test.png	v04-followthrough
+316	1c279349d689dc6ff4447b4fda4292dce74c8e6b	2026-09-26T21:54:36+02:00	Vxtzq	Update index.html	4242676daebbe7e5713102712216c6271290a278	M: docs/index.html	v04-followthrough
+317	fef5a10257a50af2a5af4cf75e0f9e6cecf5a994	2026-09-26T21:57:12+02:00	Vxtzq	Update index.html	69e3e83c96d5d20a75e6f91fd628cf367f396cec	M: docs/index.html	v04-followthrough
+318	aafe560b75270caae14a89f22ec77534ba4f4a16	2026-09-26T22:31:03+02:00	Vxtzq	Update requirements.txt	d7e9c24b39fcc43a414c4f64216863d5b53c5d27	M: requirements.txt	v04-followthrough
+319	7055348e75e93c0e5b26bd7d94e96d48ec989ec9	2026-09-26T22:34:58+02:00	Vxtzq	Update requirements_cuda.txt	efb325b8451db4a7ac07a79218b08b6dc25839cc	M: requirements_cuda.txt	v04-followthrough
+320	cc0737111478abf83f062eb806ca790f17631dc0	2026-09-26T22:35:12+02:00	Vxtzq	Add pywebvue to requirements	b27615e4bc7b71b6ec644bb7b3dba71008d0682f	M: requirements_directml.txt	v04-followthrough
+321	3d83d50c6418f001aea53acc26dfc28aa4fa6bee	2026-09-26T22:36:15+02:00	Vxtzq	Update requirements_rocm.txt	1b5f1fe29256566eff9c3912750fba580770441a	M: requirements_rocm.txt	v04-followthrough
+322	2122e473015efb35087d923cac70721074f05f7c	2026-09-26T22:50:58+02:00	Vxtzq	Update index.html	ad896f338154ad66d7460b24e51ee9f98588144a	M: docs/index.html	v04-followthrough
+323	9cc4d2aef0e7904526fa44a697e019e81cbff8f0	2026-09-26T22:58:21+02:00	Vxtzq	Update index.html	c505f4407e7f786bc7ffbcbde504b1212efb0257	M: docs/index.html	v04-followthrough
+324	38dfb35245d2f4d3441cd83dcb103af8efaa3405	2026-09-26T23:03:32+02:00	Vxtzq	Update index.html	3b4b58f07e0e3d7112064823a5297daa341bb3b0	M: docs/index.html	v04-followthrough
+325	ac1975be3c21f2b85d2855b57f8228332fb11cf9	2026-09-26T23:09:53+02:00	Vxtzq	Modify .btn-hf styles in index.html	36ac565c6e707680c30f74c6b1ef600ad65225bd	M: docs/index.html	v04-followthrough
+326	5d7fcf702d244de228ece2c7d02522970f5a191b	2026-09-26T23:22:31+02:00	Vxtzq	Update index.html	94d7c03249f4a6606eb757e502f1852b1476f444	M: docs/index.html	v04-followthrough
+327	004d89491276047c4587f08e572d8bf190b58d09	2026-09-26T23:57:02+02:00	Vxtzq	Update index.html	30636fd4fd1869d6417cd16b12757b332c7f6e1f	M: docs/index.html	v04-followthrough
+328	9afe0b4cb57099528863bba7399ee829243020af	2026-09-27T13:06:31+02:00	Vxtzq	Update index.html	9de2e918da39dafc546490712d0b44ef220ba790	M: docs/index.html	v04-followthrough
+329	43344b83868b6f821fcd603398f3dcb7654a15d0	2026-09-27T17:39:38+02:00	Vxtzq	Update index.html	ea3744a4b1ec148d1d3837143a30468244c6e960	M: docs/index.html	v04-followthrough
+330	b86500b8e19d866265eb7ca580d6b951a56bde05	2026-10-03T20:19:28+02:00	Vxtzq	Update client.py	b82b6084ff0c13e646720cb79289be4906d69ff2	M: client.py	gui-previews-and-graphs
+331	ad75068dee0aabbb48392153db788d4df0f216b9	2026-10-03T21:47:14+02:00	Vxtzq	Update client.py	ea3744a4b1ec148d1d3837143a30468244c6e960	M: client.py	gui-previews-and-graphs
+332	89340243611b7a441d76234470bdf9151b1201ab	2026-10-03T22:32:29+02:00	Vxtzq	Update client.py	8a37b759a19cc6e2ae9473622dc6782ebca4b4cf	M: client.py	gui-previews-and-graphs
+333	6b5c7db2b6c2b12265bd758e618daf8939f788f7	2026-10-03T22:59:36+02:00	Vxtzq	Update client.py	4a77b9223f2f218c124d2b05aec771b6f084904d	M: client.py	gui-previews-and-graphs
+334	e91a03e772406a54ec49e3b826a7ddc27a3ed166	2026-10-03T23:32:40+02:00	Vxtzq	Update requirements.txt	5714b0c5998dba7700307c945e994b0b7036d9ad	M: requirements.txt	gui-previews-and-graphs
+335	fd9f0e21dd1c7bea9f6295b9f02f489b3cf3a509	2026-10-03T23:32:56+02:00	Vxtzq	Update requirements_cuda.txt	29faaf2eb2ed411e38ab8e7ee1006122b7402c46	M: requirements_cuda.txt	gui-previews-and-graphs
+336	bec09e4de5b22ea591476185e09aca1eb21abdc6	2026-10-03T23:33:06+02:00	Vxtzq	Update requirements_directml.txt	21c846095d88704bd09c6579acbac8242cbb0a60	M: requirements_directml.txt	gui-previews-and-graphs
+337	5f7e6bf214ab262fbdef5da77fbabff571f84072	2026-10-03T23:33:14+02:00	Vxtzq	Add new dependencies for sentencepiece, tiktoken, and transformers	4e2d5cbf3e24b9746555940d0dbe8fd091fbd361	M: requirements_rocm.txt	gui-previews-and-graphs
+338	b67bda8d1ea6a6de7f581273e0303df60c63d4ea	2026-10-03T23:38:11+02:00	Vxtzq	Update client.py	7f31479818c9c88c2362407c0f83a5cd6c2cd05d	M: client.py	gui-previews-and-graphs
+339	07d4ba80d7cd35b5515fd88dbb4e3a0216a69e4d	2026-10-03T23:55:24+02:00	Vxtzq	Update README.md	a41078869abc043accce26bcd5229f68d885900f	M: README.md	gui-previews-and-graphs
+340	a577b47afc32d90f903ef58896c0dcb8fb1d3fa7	2026-10-03T23:58:13+02:00	Vxtzq	Update client.py	d99eebf019883342178c916363c02dacb01cae8f	M: client.py	gui-previews-and-graphs
+341	c9f44ec1c84b3764ca4acc88412564e74bdc3293	2026-10-03T23:58:30+02:00	Vxtzq	Update index.html	1c3ee24ae31979eb2cee1b0a7e64937482b8a8e7	M: docs/index.html	gui-previews-and-graphs
+342	65c2b3f5a1284082f89e4ca3bb574010c3d45de3	2026-10-04T00:02:54+02:00	Vxtzq	Update client.py	ebd518e6482d4209ca0d93736c92b9cc6b697d20	M: client.py	gui-previews-and-graphs
+343	da88f73e2976be5c405f36d1814fd6cdd13b8cc5	2026-10-04T00:13:14+02:00	Vxtzq	Update client.py	1aa5104649180cd0b1d0e98fcf4e3b9e1ec15624	M: client.py	gui-previews-and-graphs
+344	2eb9b796d977f70568db4e0f12360f2b8f7e4486	2026-10-04T00:15:06+02:00	Vxtzq	Update client.py	8d6f9574c232469486978f6870bdc6d1710f1cdc	M: client.py	gui-previews-and-graphs
+345	0c147d49dc6f371b9d7bcb6084f4d5c21645b1d0	2026-10-04T00:15:43+02:00	Vxtzq	Update client.py	53bd1b5c945bd018f8504584e3709379efbda0dd	M: client.py	gui-previews-and-graphs
+346	4b9ef2e5ccaf759da55edacedeafadc8849c97ed	2026-10-04T11:20:30+02:00	Vxtzq	Update index.html	f6db008074a06237a26d43c5c3a1d2f010b68b64	M: docs/index.html	coordinator-and-motd
+347	1452044b067b0470605aeaac0f3eb5fa004f1741	2026-10-04T11:44:40+02:00	Vxtzq	Update README with HTTPS migration details	23c95e3e639c41cb0ca43896b69e6b905b5237da	M: README.md	coordinator-and-motd
+348	b01b26cd219a7a66717a0859e96ff263ebf13deb	2026-10-04T11:45:08+02:00	Vxtzq	Change API base URL to secure HTTPS	a143fce90d91a45a870402586c96c090cf18d3fd	M: docs/index.html	coordinator-and-motd
+349	30f17c798e5dd4fe74ea2d5da34228af2273d5eb	2026-10-04T11:46:42+02:00	Vxtzq	Update server URL to use HTTPS	2b7b897e1bb66905d3845388e4345bfa9caace24	M: client.py	coordinator-and-motd
+350	8471d755646ab0600242fba0151e0c5e1e7f3ecb	2026-10-04T11:47:55+02:00	Vxtzq	Fix newline at end of file in client.py	2b7b897e1bb66905d3845388e4345bfa9caace24	(no tree changes)	coordinator-and-motd
+351	6106772ffe0ed3b453d6ff2c55eed277316a6214	2026-10-04T11:48:38+02:00	Vxtzq	Update default server URL to use HTTPS	e6220ace960298ab79ba1dba01dc1d51ed7e23d5	M: client_nogui.py	coordinator-and-motd
+352	d1fd1288a7df3cb3459996099f001d8a6355fea5	2026-10-04T11:51:55+02:00	Vxtzq	Add v0.5 summary to motd.txt	8da53acfde5a8a21e589748f8bc1fc6540b01640	A: docs/motd.txt	coordinator-and-motd
+353	5429f61e54618994df650668ad7022ada497cd0c	2026-10-04T12:05:06+02:00	Vxtzq	Implement MOTD pop-up and time left estimation	d31ae15ffae85d865cec28d605830653a4a3461f	M: client.py	coordinator-and-motd
+354	2d908d75d958504533da78adea154ea355844fe3	2026-10-04T14:44:18+02:00	Vxtzq	Update client.py	f188b0dcb787f6c1d42f8e899b23b1a5979bc366	M: client.py	coordinator-and-motd
+355	f90583e167af0520de73874d04a1032750dcb601	2026-10-04T14:45:04+02:00	Vxtzq	Update client_nogui.py	2bd1f43371bc1ad99ab03a9726d98d54ec19b95b	M: client_nogui.py	coordinator-and-motd
+356	b4142a55cdbbbe233a2dba7a617d427bd9130e1a	2026-10-04T15:36:02+02:00	Vxtzq	Update client.py	ba670e4409781eecf9da1852a9a0e9e62956e58b	M: client.py	coordinator-and-motd
+357	d60718ac0f0b8b8e5d87187f851c2bf753fdf3e8	2026-10-04T15:36:26+02:00	Vxtzq	Update default server URL in client_nogui.py	6ce966522b11bbb6876b74e5b0a2e455532380d6	M: client_nogui.py	coordinator-and-motd
+358	170091010fd17391f9c5e5f41c17fa3a3983b5e0	2026-10-04T16:21:20+02:00	Vxtzq	Update install.sh	f483e8fbec278c94766f1ca59591d3b20955fc36	M: install.sh	universal-installers
+359	e1ffd557d30c5abf6b72091b9859b6a8e77572d1	2026-10-04T16:22:51+02:00	Vxtzq	Update install.bat	0407b95ab56e554a6ebe63849f283aa0f10abb32	M: install.bat	universal-installers
+360	bf4cf1bd5c442555729853387474af18909cf8d4	2026-10-04T16:31:39+02:00	Vxtzq	Update requirements.txt	cfbe9df8c1a805d2baa7bf3fd3ed888f1814cfd5	M: requirements.txt	universal-installers
+361	5a1235fbdfe974ce64ebbc3d4902eadb090251fd	2026-10-04T16:31:47+02:00	Vxtzq	Add safetensors to CUDA requirements	98392f4574fffd646ef946e2979c6dcf434bd5c6	M: requirements_cuda.txt	universal-installers
+362	6402198295af7446b890e0b77fd1f04677079e00	2026-10-04T16:31:54+02:00	Vxtzq	Add 'safetensors' to requirements	fc34bd8ff98758f25904d4ccf70e4932fe9f909e	M: requirements_directml.txt	universal-installers
+363	dd2788f8f77d596a118e1cea1824522032d7e746	2026-10-04T16:32:01+02:00	Vxtzq	Update requirements_rocm.txt	70e8bd6e60aabcd150eeecd130e7ed0f2ff7849b	M: requirements_rocm.txt	universal-installers
+364	a6f4659c07c6d13bb77528916fe44aaf9cf01a16	2026-10-04T16:37:02+02:00	Vxtzq	Update index.html	2ab42b37b8fa5e135aa66136fdf8745ceb61ce9e	M: docs/index.html	universal-installers
+365	e63f9d9e858c74db9bde9fea7787ae03354da044	2026-10-04T16:53:05+02:00	Vxtzq	Update client.py	97c3b4ca3c4fab20650d6befee357300b6f3d3cf	M: client.py	hf-weights-and-chunked-deltas
+366	ee3a9b9c637f19f13b22acc1330f744295aebea3	2026-10-04T17:00:49+02:00	Vxtzq	Update README.md	0c6fd8bd93062ba6faf802ab35e2a9277080d6d8	M: README.md	universal-installers
+367	68366945dad60571c649f595757789a15c672e16	2026-10-04T17:34:06+02:00	Vxtzq	Update install.sh	2e49bac71e772df03dc5b7dfbe4c89cdb9151c38	M: install.sh	universal-installers
+368	8ef5af35acf1d583c8bf228ee7311ef81ebbbb38	2026-10-04T17:34:33+02:00	Vxtzq	Update print statement from 'Hello' to 'Goodbye'	8b55cbe7549e3f6d039eb60ff11982d869d8d68c	M: install.bat	universal-installers
+369	d8d90882b5f83a54f98fdf034c62e1484d14603e	2026-10-04T17:38:03+02:00	Vxtzq	Add 'Easy install' to key changes in README	43dbca45bfd24b9edfd673b561c6ca437b39197c	M: README.md	universal-installers
+370	58dfaa2e627ce4412f754ed35d24c8aafb67f93f	2026-10-04T17:43:44+02:00	Vxtzq	Create version.txt	4183300a8b756298663d4025de895539bf066597	A: docs/version.txt	universal-installers
+371	e274fba6a9c8a77e7a07e531a450d1941683cae5	2026-10-04T18:07:56+02:00	Vxtzq	Update client_nogui.py	71d39bb3f6f4255f4d885297ecf3b9d00eca3eb6	M: client_nogui.py	hf-weights-and-chunked-deltas
+372	4455a14c6f117d92831a02a4acf548a6e560375a	2026-10-04T18:10:49+02:00	Vxtzq	Update client.py	289e258f9a2a9c28d62c3078ea89ed02b03af337	M: client.py	self-update-and-tail-repair
+373	052790418b45e0c5b09d04f521289cbe5cd61df9	2026-10-04T18:11:44+02:00	Vxtzq	Update client.py	65b137eb6e395d1d651f83e59a07a6f6224723ee	M: client.py	self-update-and-tail-repair
+374	d55f704b2152293fab75db040b0b74b130e96b00	2026-10-04T18:13:21+02:00	Vxtzq	Update client_nogui.py	1e583af3b61147f0299de4fc73fa34b863e800f7	M: client_nogui.py	self-update-and-tail-repair
+375	4cf3217beefb39ac383195404fe89718ac33ee5d	2026-10-04T18:13:40+02:00	Vxtzq	Update client_nogui.py	ad14f86916c2b6cfc515dbc6fb8f87ceebbffbd0	M: client_nogui.py	self-update-and-tail-repair
+376	868ec29022ff1a20b2e429bc84cadde56ec1eba3	2026-10-04T18:13:51+02:00	Vxtzq	Update client.py	a6ec29616b94982aebbcf8e918852dea7ac8fa17	M: client.py	self-update-and-tail-repair
+377	d15b9ed29de2681e40cf1326ed3fe233d1546255	2026-10-04T19:46:16+02:00	Vxtzq	Update installation instructions for Linux/MacOS	2830fe14438b4b1a6fb65b1f3d330a5b5ea723a7	M: docs/easy_install.md	onboarding-and-data-docs
+378	b7b4e59910eb0f0915a523e148cf439b597fd120	2026-10-04T19:47:15+02:00	Vxtzq	Revise Windows one line install command	fea11ee9386bcde81d41e85da630b026c07b93c5	M: docs/easy_install.md	onboarding-and-data-docs
+379	06cba2a131dee8a77aa8dadf8e7b01815383b456	2026-10-04T19:48:02+02:00	Vxtzq	Rename Quick Start section to Installation	7f98d116c43a729a1b5a5d91ac16252eae405314	M: README.md	onboarding-and-data-docs
+380	dfd0b05d5562e93cc6f42113803e4117121b71cc	2026-10-04T19:50:32+02:00	Vxtzq	Update DATA.md	7ee100046e997cf4c5ba615f33a21226ead469ad	M: docs/DATA.md	onboarding-and-data-docs
+381	1c19cf7a9b1e088572fbe032cc1a0258e34e010e	2026-10-04T19:51:57+02:00	Vxtzq	Update DATA.md	e7fb9b83ca4fb5c2f32cc0c81c9647937ea72b69	M: docs/DATA.md	onboarding-and-data-docs
+382	320f0fd7c5b055a16fd82587a54523d796b578b8	2026-10-04T19:53:09+02:00	Vxtzq	Update DATA.md	80139be9a5cf7277c80dab18fa129df7b81e0b6d	M: docs/DATA.md	onboarding-and-data-docs
+383	ed95b3d684177402ed8ec97b63cd57a21b7d3d9e	2026-10-04T19:54:29+02:00	Vxtzq	Update DATA.md	12676bfcbab7d40005f0de51c00d1f915006da70	M: docs/DATA.md	onboarding-and-data-docs
+384	619343df747a9c5b6e95a3b1f04d5fd2e8b3347d	2026-10-04T19:57:32+02:00	Vxtzq	Update README.md	37c4e24e3dbf99002c6c778a042bd5db747a258b	M: README.md	onboarding-and-data-docs
+385	b96efe357a4c49ad4cf62249b428edcda3403e8c	2026-10-05T21:52:40+02:00	Vxtzq	Update ARCHITECTURE.md	621a558520b4c9d48c881aa9e41b02798916f03f	M: docs/ARCHITECTURE.md	onboarding-and-data-docs
+386	6a916694729a487b126730fcbfc97351f2ce5664	2026-10-05T22:56:15+02:00	Vxtzq	Update index.html	aa8b8f07f81cd378094bac3f0b0fe8535aa82bfb	M: docs/index.html	onboarding-and-data-docs
+387	c3689247a7fc3bba4ee0d8116b4135d52a7b4481	2026-10-05T22:59:15+02:00	Vxtzq	Update index.html	348a557b32a819fb90551e3468df7e2cd32ee6d8	M: docs/index.html	onboarding-and-data-docs
+388	ffbc428aa67ab006b8799052ad32dcb39a89857e	2026-10-05T23:01:18+02:00	Vxtzq	Update installation steps in index.html	aa2d469227e2fbd227a4b30dee983d9e196ef400	M: docs/index.html	onboarding-and-data-docs
+389	707dbb91f83f7fe2739e66a175058b0eb98820f0	2026-10-05T23:03:02+02:00	Vxtzq	Update README.md	370480ecba76fb4c781276ab0f1ccbe8ff067144	M: README.md	onboarding-and-data-docs
+390	3d47f73d6a119030b9f4b72fe2375feabfa5dc20	2026-10-05T23:03:38+02:00	Vxtzq	Update README.md	170f7673d16303c3acd8eb1f839ad636285d4033	M: README.md	onboarding-and-data-docs
+391	6544bf93de059e1ec89b00bee063788002d79eba	2026-10-05T23:04:09+02:00	Vxtzq	Update README.md	843d5a166ca415601b802add136f321babf42306	M: README.md	onboarding-and-data-docs
+392	4984a3d4d58316f413485666f01a114ac3bcc5f5	2026-10-07T16:35:35+02:00	Vxtzq	Update fmt.Println message from 'Hello' to 'Goodbye'	9e2763419c821f00b493635c20728c47cebb25f3	M: install.bat	installer-compatibility
+393	73a757bb69f36e2129a0ac6ad257f030e9b58d96	2026-10-10T13:27:55+02:00	Vxtzq	Update print statement from 'Hello' to 'Goodbye'	d63cef135424ae4c5d7e260ae998493cf389cb16	M: install.bat	installer-compatibility
+394	2c421c798478d7c9bdc06b7f470b62a160533526	2026-10-10T13:49:44+02:00	Vxtzq	Update install.bat	25c3552542b1ed6218ee46f844aaf17b3f995fd9	M: install.bat	installer-compatibility
+395	dd4328500109124bfd076175cff21daa095fdf7a	2026-10-10T13:54:42+02:00	Vxtzq	Update install.bat	49b7b755b1d39c069cfff2a5a96ae0394be98640	M: install.bat	installer-compatibility
+396	0cddf8d6f982587c6a40e1bab9c0d61334374dba	2026-10-10T14:03:23+02:00	Vxtzq	Update print statement from 'Hello' to 'Goodbye'	7049245b0d7ccfcaeb49392ebc1f16984a395d8d	M: install.bat	installer-compatibility
+397	f27da3652fb300d37a783be66011e122dbb976c2	2026-10-10T21:22:10+02:00	Vxtzq	Update install.bat	1db31552329ec0b15b85971709fbf148e14528b3	M: install.bat	installer-compatibility
+398	8640bc58f34d5ef58e716c195f3de2f09e84c042	2026-10-10T22:47:06+02:00	Vxtzq	Update install.bat	70ed82383b138d50754de83d4cb0a4dd8f7bc250	M: install.bat	installer-compatibility
+399	b07a14eb7830adc55eec1bffa47bb0d4b8216ec7	2026-10-10T23:05:31+02:00	Vxtzq	Update install.bat	ecf94d5396ed879ea58586c4398632d279196531	M: install.bat	installer-compatibility
+400	89554f6f91f63e32b8491be5f46fdb58bca76ca9	2026-10-10T23:08:42+02:00	Vxtzq	Update install.sh	30f7eb2ad26711f80135251357e0cbdfbcdf4ad1	M: install.sh	installer-compatibility
+401	079a1334a520ec19b9d31c45cecef7eb77fcc004	2026-10-10T23:10:28+02:00	Vxtzq	Fix conditional statement in install.sh	30f7eb2ad26711f80135251357e0cbdfbcdf4ad1	(no tree changes)	installer-compatibility

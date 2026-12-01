@@ -4,76 +4,72 @@
   "source_log_sha256": "1e45ba9233360e47abc10f983c2d63e1183c9779be321ac7651a6ddd3b66ebd8",
   "traversal": "Reverse the commit records in log.txt; preserve file order, including merges.",
   "total_commits": 1248,
-  "reviewed_through_ordinal": 301,
-  "reviewed_commit_count": 301,
+  "reviewed_through_ordinal": 401,
+  "reviewed_commit_count": 401,
   "additional_checkouts_this_pass": 100,
-  "last_reviewed_sha": "8a03218af295d4090add912dcdfd95d0b1508f0e",
-  "last_reviewed_author_date": "2026-09-26T19:26:37+02:00",
-  "next_ordinal": 302,
-  "next_sha": "bb11592a19d2494165349189ef1d94890e8969b0",
-  "next_subject": "Update labels and descriptions in index.html",
-  "remaining_commit_count": 947,
+  "last_reviewed_sha": "079a1334a520ec19b9d31c45cecef7eb77fcc004",
+  "last_reviewed_author_date": "2026-10-10T23:10:28+02:00",
+  "next_ordinal": 402,
+  "next_sha": "e7bbe62cb8e5eb9c327f001f93f53fe8bd5d7df3",
+  "next_subject": "Update install.bat",
+  "remaining_commit_count": 847,
   "historical_working_copy": "../c1 (relative to c3 repository root)",
-  "historical_working_copy_head": "8a03218af295d4090add912dcdfd95d0b1508f0e",
+  "historical_working_copy_head": "079a1334a520ec19b9d31c45cecef7eb77fcc004",
   "historical_working_copy_clean": true,
-  "narrative": "summaries/0202-0301-engram-rounds-and-desktop-client.md",
-  "commit_ledger": "summaries/0202-0301-commits.tsv",
+  "narrative": "summaries/0302-0401-v05-direct-weights-and-installers.md",
+  "commit_ledger": "summaries/0302-0401-commits.tsv",
   "verification": {
     "verified_new_entry_range": [
-      202,
-      301
+      302,
+      401
     ],
     "source_log_sha256_verified": true,
     "checkpoint_positions_verified": true,
+    "all_new_commit_objects_exist": true,
     "checkout_order_confirmed_in_reflog": true,
     "new_checkouts_confirmed_in_reflog": 100,
     "context_recheckouts_this_pass": 0,
     "linear_parent_chain_for_reviewed_entries": true,
     "parent_chain_verification_range": [
-      202,
-      301
+      302,
+      401
     ],
     "all_ledgers_cover_exact_reviewed_prefix": true,
     "new_ledger_metadata_and_changed_paths_verified": true,
-    "cli_rename_blob_identical": true,
-    "cli_rename_entry_checked": 285,
-    "logo_copy_blobs_identical": true,
-    "logo_copy_entry_checked": 273,
-    "logo_reupload_blob_identical": true,
-    "logo_reupload_entry_checked": 270,
     "restored_tree_entry_pairs_verified": [
       [
-        268,
-        270
-      ],
-      [
-        275,
-        277
+        329,
+        331
       ]
     ],
-    "restored_website_blob_entry_pair_verified": [
-      260,
-      278
-    ],
     "empty_tree_commit_ordinals_verified": [
-      203,
-      218,
-      219,
-      220,
-      264,
-      267
+      350,
+      401
     ],
     "narrative_sha_references_resolve_within_reviewed_prefix_or_next_entry": true,
     "summary_group_coverage_verified": true,
     "local_markdown_links_verified": true,
     "local_markdown_heading_anchors_verified": true,
     "json_tsv_readability_verified": true,
-    "parameter_counts_calculated_from_source": true,
+    "changed_python_file_snapshots_syntax_checked": 24,
+    "python_syntax_error_entry_ordinals": [
+      372
+    ],
+    "gui_syntax_repair_entry_verified": 373,
+    "python_syntax_check_interpreter": "3.15.1",
+    "bash_syntax_checked_entry_ordinals": [
+      358,
+      367,
+      400,
+      401
+    ],
+    "bash_syntax_checks_passed": true,
     "historical_working_copy_clean_and_detached": true,
     "notes_workspace_head_unchanged": true,
     "application_runtime_tested": false,
     "installers_executed": false,
+    "updaters_executed": false,
     "binary_image_visuals_reviewed": false,
-    "external_api_or_huggingface_artifacts_contacted": false
+    "external_api_huggingface_or_github_artifacts_contacted": false
   }
 }

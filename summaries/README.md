@@ -8,22 +8,22 @@ implemented behavior from documentation claims and illustrative numbers.
 
 - Source: [`../log.txt`](../log.txt), **1,248 commits**; its verified SHA-256 is
   saved in [progress.json](progress.json).
-- Reviewed: **#1–#301**, August 18–September 26, 2026 (recorded `+02:00` dates).
-- Latest pass: **100 new entries, #202–#301**, individually checked out in `../c1`
+- Reviewed: **#1–#401**, August 18–October 10, 2026 (recorded `+02:00` dates).
+- Latest pass: **100 new entries, #302–#401**, individually checked out in `../c1`
   relative to this `c3` workspace. No historical source files were edited.
-- Stopped at: **`8a03218af295d4090add912dcdfd95d0b1508f0e`** (#301),
-  `2026-09-26T19:26:37+02:00`.
-- Next: **`bb11592a19d2494165349189ef1d94890e8969b0`** (#302),
-  `Update labels and descriptions in index.html`.
-- Remaining: **947 commits**. No entries after #301 have been reviewed.
+- Stopped at: **`079a1334a520ec19b9d31c45cecef7eb77fcc004`** (#401),
+  `2026-10-10T23:10:28+02:00`.
+- Next: **`e7bbe62cb8e5eb9c327f001f93f53fe8bd5d7df3`** (#402),
+  `Update install.bat`.
+- Remaining: **847 commits**. No entries after #401 have been reviewed.
 
-`../c1` is clean and detached at #301. Keep this notes checkout in place.
+`../c1` is clean and detached at #401. Keep this notes checkout in place.
 After checking the working-tree status, the next historical checkout from `c3`
 is:
 
 ```sh
 git -C ../c1 status --short --branch
-git -C ../c1 checkout bb11592a19d2494165349189ef1d94890e8969b0
+git -C ../c1 checkout e7bbe62cb8e5eb9c327f001f93f53fe8bd5d7df3
 ```
 
 ## Chapters and ledgers
@@ -32,15 +32,16 @@ git -C ../c1 checkout bb11592a19d2494165349189ef1d94890e8969b0
 | --- | --- | --- | --- |
 | [First client and public face](001-0101-first-client-and-public-face.md) | #1–#101; #101 points to its continued account | #1–#101 | [001-0101-commits.tsv](001-0101-commits.tsv) |
 | [Crowd-v1 and changing data paths](0102-0201-crowdv1-and-changing-data-paths.md) | #101–#185; #186–#201 points to its continued account | #102–#201 | [0102-0201-commits.tsv](0102-0201-commits.tsv) |
-| [Engram, rounds, and the desktop client](0202-0301-engram-rounds-and-desktop-client.md) | #186–#301; completes the preceding pass's data/site transition | #202–#301 | [0202-0301-commits.tsv](0202-0301-commits.tsv) |
+| [Engram, rounds, and the desktop client](0202-0301-engram-rounds-and-desktop-client.md) | #186–#292; #293–#301 points to its continued account | #202–#301 | [0202-0301-commits.tsv](0202-0301-commits.tsv) |
+| [v0.5, direct weights, and installed applications](0302-0401-v05-direct-weights-and-installers.md) | #293–#401; completes the preceding public-description group | #302–#401 | [0302-0401-commits.tsv](0302-0401-commits.tsv) |
 
 Narrative ranges can overlap when a story crosses a pass boundary. Ledger rows
-do not: together these three ledgers cover exactly #1–#301 once each.
+do not: together these four ledgers cover exactly #1–#401 once each.
 
 ## First chapter at a glance
 
 This is earlier-pass coverage, retained for navigation; the current stopping
-point is #301 above.
+point is #401 above.
 
 | Entries | Historical development | Anchor commit(s) |
 | --- | --- | --- |
@@ -73,6 +74,9 @@ in chapter three.
 
 ## Third chapter at a glance
 
+This is earlier-pass coverage; the final group's canonical account continues
+in chapter four.
+
 | Entries | Historical development | Anchor commit(s) |
 | --- | --- | --- |
 | #186–#208 | Views/handlers restored; local-only data gives way to prefetched HF ranges | `1c9637a`, `157994e`, `8ffd3cd` |
@@ -83,30 +87,46 @@ in chapter three.
 | #253–#264 | Accumulation experiments and adaptive 128K default; repeated website treatments | `8f55066`, `cb1305c`, `3e7dfd1` |
 | #265–#282 | Logo replacements/copies, partial data-guide update, public messaging | `0d5e0d8`, `e632205`, `af24744` |
 | #283–#292 | v0.4: unchanged CLI rename plus 1,582-line desktop client and launch-doc edits | `b723fcc`, `9cfcf2d`, `a164ce2` |
-| #293–#301 | Architecture note identifies closed server; GPLv3 text replaces MIT; copy continues | `243491e`, `89da6c8`, `8a03218` |
+| #293–#329 | Architecture note, GPLv3 text, ownership copy, and responsive site follow-ups; continued in chapter four | `243491e`, `89da6c8`, `9afe0b4` |
+
+## Fourth chapter at a glance
+
+| Entries | Historical development | Anchor commit(s) |
+| --- | --- | --- |
+| #293–#329 | Canonical public-description group; GUI requirements partly repaired; responsive header | `89da6c8`, `aafe560`, `9afe0b4` |
+| #330–#345 | Temporary CLI replacement/restoration; GUI deadlines, decoded previews, graph/event iterations | `b86500b`, `ad75068`, `b67bda8`, `da88f73` |
+| #346–#357 | Direct reachability display, HTTPS endpoint changes, calibration time and MOTD | `4b9ef2e`, `5429f61`, `b4142a5` |
+| #358–#370 except #365 | Hardware wheel selection, GUI setup, desktop integration, version feed | `1700910`, `6836694`, `8ef5af3`, `58dfaa2` |
+| #365 and #371 | HF safetensors/cache and chunked submission; CLI adds disk-backed payload handling | `e63f9d9`, `e274fba` |
+| #372–#376 | Self-update helpers, truncated GUI tail and immediate repair, CLI opt-out | `4455a14`, `0527904`, `d55f704` |
+| #377–#391 | Installer commands replace stale shortcuts; external pending-data route; README onboarding | `d15b9ed`, `ed95b3d`, `707dbb9` |
+| #392–#401 | Windows Python/pip/quoting changes, final-location environments, compatibility pins; #401 empty | `4984a3d`, `8640bc5`, `b07a14e`, `89554f6` |
 
 ## Continuation and verification
 
-**The v0.4 rollout and public-description sequence remains open.** The GUI's
-required `webview` import lacks a requirements entry, its backend-switch dialog
-promises a restart that the handler does not launch, and its `localSteps` counts
-micro-steps while the CLI counts optimizer steps. The architecture note says
-the coordinator source is closed; no server or publisher appears. README/site
-still advertise MIT after the GPLv3 file replacement. Follow these questions
-in chapter three before choosing the next narrative boundary.
+**The installer sequence remains open.** Final-location environments replace
+relocation, but the Unix no-rsync copy fallback can remove the new environment,
+and its uv fallback lacks the Windows path's pip seeding. Windows quoting,
+GUI setup, compatibility checks, and differing 0.5/0.7 version strings need
+continuation. The GUI still does not restart after a backend switch; its
+anonymous route ignores the visible server field; GUI/CLI `localSteps` differ.
+The DirectML requirements misspelling, MIT/GPL presentation mismatch, and data
+guide/reader format mismatch remain. No coordinator or publisher source appears.
 
-The latest pass verified the input digest, checkpoint positions, all commit
-objects, actual parent chain, exact 100-checkout reflog sequence, unchanged CLI
-rename, identical logo copies/reupload, restored trees/page blob, and all six
-empty commits in #202–#301. Validation also checks
-combined ledger coverage, SHA references, summary groups, local note links,
-JSON/TSV readability, and checkpoint arithmetic. There were no context
-re-checkouts; earlier source was reread using `git show`.
+The latest pass verified the input digest/checkpoint, all new commit metadata
+and parents, exactly 100 ordered reflog checkouts, #329/#331's identical trees,
+and empty commits #350/#401. All four ledgers cover #1–#401 without gaps or
+duplicates. Validation checks metadata/paths, SHA references, narrative groups,
+local note links/anchors, JSON/TSV readability, and checkpoint arithmetic.
+There were zero context checkouts; earlier source was reread with `git show`.
 
-These are source-history notes. No historical application, browser, desktop
-window, installer, coordinator, training job, or remote HF artifact was
-run/contacted, and binary asset visuals were not reviewed. Parameter counts are
-calculations from source shapes; training totals and performance remain claims.
+Compilation-only checks of all 24 changed Python-file snapshots find just
+#372's truncated GUI syntax error, repaired in #373. Bash syntax checks pass
+at #358/#367/#400/#401. No historical application, browser, desktop window,
+installer, updater, coordinator, training job, or remote HF/GitHub artifact
+was run/contacted. No packages were installed; binary visuals were not reviewed.
+Source checks do not establish target-version compatibility, successful
+installation, deployment, measured memory/performance, or successful training.
 
 Use [progress.json](progress.json) as the authoritative resume position, not
 `c1`'s HEAD alone. Traverse the exact reversed-file order, inspect each actual

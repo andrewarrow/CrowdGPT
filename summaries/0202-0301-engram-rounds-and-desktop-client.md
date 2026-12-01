@@ -331,30 +331,18 @@ now target the GUI filename, while the old shortcut guide still targets
 
 ## #293–#301: An architecture note, GPL text, and broader public positioning
 
-**September 20, 21:11–September 26, 19:26.** #293–#294 change the README slogan
-and describe a project for training arbitrarily large LLMs using volunteered
-compute. `243491e` (#295) finally fills the previously blank
-`docs/ARCHITECTURE.md`; #296 formats it and #297 adds an audit/safety assertion.
-It identifies a central coordinator and a PyTorch training client, and explicitly
-says the server code is closed source for security reasons. This supplies a
-contemporary explanation for its absence, not server implementation evidence
-or proof of the document's safety claims.
+This pass stopped inside a continuing public-description sequence. Its
+canonical account, including the dated architecture note, MIT-to-GPLv3 text
+transition, and the website's changing claims, now appears with **#293–#329 in
+[chapter four](0302-0401-v05-direct-weights-and-installers.md#293329-ownership-language-gpl-text-and-the-rest-of-the-v04-presentation)**.
+The #293–#301 ledger rows remain counted only in this chapter's ledger.
 
-`80f0e11` (#298) changes just the license heading from MIT to GPL while leaving
-the MIT body intact. `89da6c8` (#299) replaces that inconsistent file with the
-674-line GNU GPL version 3 text. The README badge and website footer still say
-MIT at #301. This records the exact text transition and remaining presentation
-mismatch, without inferring intent beyond the commits or offering a legal
-interpretation.
+## Earlier-pass handoff and verification
 
-#300–#301 revise website positioning again: collaborative training, an aim of
-a zero-dollar/datacenterless/open AI, and comparisons to Qwen3.8. “Run your own
-coordinator” is removed from one feature paragraph. There is no accompanying
-architecture or training code change. These claims should be read beside the
-new statement that coordinator source is closed, not as evidence of a fully
-open end-to-end system.
-
-## Handoff and verification
+The following records the end of the #202–#301 pass. Current progress is in
+[progress.json](progress.json) and the [index](README.md). Chapter four follows
+the GUI dependency/preview work, transport changes, and installer rollout;
+its handoff supersedes the continuation position below.
 
 Stopped at **#301, `8a03218af295d4090add912dcdfd95d0b1508f0e`**, authored
 **2026-09-26T19:26:37+02:00**. Next is **#302,
