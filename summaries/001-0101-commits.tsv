@@ -1,0 +1,102 @@
+ordinal	sha	author_date	author	subject	tree_sha	changed_paths	summary_group
+1	da9db6fd21c65da4001cc229a56c7c45b6837873	2026-08-18T22:31:01+02:00	Vxtzq	Initial commit	c36c477cfdb3581d308e4c5de19422696494e8b3	A: README.md	identity
+2	d52cb68a995fab99bedf336d319ac2e33b695e68	2026-08-18T22:32:04+02:00	Vxtzq	Add files via upload	b3402b3c76015b8c05b1e8aaaceb7d86f0033344	A: crowdgpt.png	identity
+3	1976fb8d277420a53561932063deddfa5195fb33	2026-08-18T22:32:29+02:00	Vxtzq	Update README.md	72d4b20d84ffb7ba21ddfc28af403135a84cb683	M: README.md	identity
+4	05995663dd7c50caf6a927b76d0e133ecc162aad	2026-08-18T22:32:41+02:00	Vxtzq	Update README.md	ab2fb06864a97298575d603d76ec8dfd36f7cc1c	M: README.md	identity
+5	ad90c311db8f7b0943d49f0da3477e3f88bad544	2026-08-19T08:40:05+02:00	Vxtzq	Create client.py	0dd4934b2c15e262884dc20fa1410b63526a5c51	A: client.py	first-client
+6	4b893172dbc4a051f832e9202f7aa8498b4a7997	2026-08-19T08:40:18+02:00	Vxtzq	Update README.md	31d3af8d6e8bb14c3e5627adebc08d7c7d0d8caa	M: README.md	onboarding
+7	b1323fd589aee7ed1b657fa1b895f61fed86cd0a	2026-08-19T08:41:23+02:00	Vxtzq	Add files via upload	6b2032146f674af4fb6c9c32df690a89289acbde	M: crowdgpt.png	onboarding
+8	c19a3bce943d600fdd93980ca3b73cf55f26a57b	2026-08-19T08:42:12+02:00	Vxtzq	Delete crowdgpt.png	5533f91db718166341a4250fb08546ecc677cd99	D: crowdgpt.png	onboarding
+9	e98fa21a276b7306b458c25f6c1f279cd9584a24	2026-08-19T08:42:20+02:00	Vxtzq	Add files via upload	6b2032146f674af4fb6c9c32df690a89289acbde	A: crowdgpt.png	onboarding
+10	ac1f840549430dfbe50df461d3d614c6c981816b	2026-08-19T08:43:21+02:00	Vxtzq	Update README.md	281a628e04e1e2150ee176db8e973547dcf30fb3	M: README.md	onboarding
+11	e7d9ac53707a7045520231cda763c66a3712c035	2026-08-19T08:43:43+02:00	Vxtzq	Delete crowdgpt.png	00df5b06bdd69006882156618bba2da66b70d7f1	D: crowdgpt.png	onboarding
+12	fe99a6a2a554b63429d4257baa66bfa5ef115be2	2026-08-19T08:43:52+02:00	Vxtzq	Add files via upload	099e4f071ac8aa2dca067179c59610d36d803000	A: crowdgpt.png	onboarding
+13	bab2988665791e8cfb497ee5af57a67f23b83d5c	2026-08-19T08:44:10+02:00	Vxtzq	Delete crowdgpt.png	00df5b06bdd69006882156618bba2da66b70d7f1	D: crowdgpt.png	onboarding
+14	307b32467b2328015ac95d894a6285ad469a13fe	2026-08-19T08:44:22+02:00	Vxtzq	Add files via upload	099e4f071ac8aa2dca067179c59610d36d803000	A: crowdgpt.png	onboarding
+15	b06d8a5813ef364eb6087977e96f4f2ccbfc60e4	2026-08-19T08:44:48+02:00	Vxtzq	Update README.md	599759ec0b85edb849eb4d867f4cc13718a446f9	M: README.md	onboarding
+16	48720ddc7ad29a8e3e62912704c2cc2760c3e746	2026-08-19T08:45:49+02:00	Vxtzq	Update README.md	13db8b44d99e6ea42cdb9741fc57ce7e31899427	M: README.md	onboarding
+17	71bdbe2f56591f5e9f91572c89ba78a889f018bb	2026-08-19T08:46:15+02:00	Vxtzq	Delete crowdgpt.png	77b3fdd8ffee438404fdeef85a9a41ae4dbb8ea5	D: crowdgpt.png	onboarding
+18	04e4e9c14658c1f8e70b515c9dd04d65aa48f9d3	2026-08-19T08:46:25+02:00	Vxtzq	Add files via upload	8053e9a4cb8a4fc3181558abf47dab0f03e39afa	A: crowdgpt.png	onboarding
+19	dd33cc5af5221b954b046c688980e47cb25c71a2	2026-08-19T08:52:54+02:00	Vxtzq	Delete crowdgpt.png	77b3fdd8ffee438404fdeef85a9a41ae4dbb8ea5	D: crowdgpt.png	onboarding
+20	d0a10cc6f70d01be489bff7e5f4ff3e5a8112267	2026-08-19T08:53:06+02:00	Vxtzq	Add files via upload	f7407d0f6d9753dd7c8f7c395834127a6d9c2b79	A: crowdgpt.png	onboarding
+21	afee6f44c6abe7046b790c89bc9f0eaf5736451c	2026-08-19T08:54:22+02:00	Vxtzq	Delete crowdgpt.png	77b3fdd8ffee438404fdeef85a9a41ae4dbb8ea5	D: crowdgpt.png	onboarding
+22	3327006ffbebe7e9e35740de6dba3b2137f4ec9e	2026-08-19T08:54:31+02:00	Vxtzq	Add files via upload	067a9c8812bef98d562a8e8750c520ccaad8dc8a	A: crowdgpt.png	onboarding
+23	2b72d746314242defca766b0ca9a9fb43b206a78	2026-08-19T08:55:27+02:00	Vxtzq	Delete crowdgpt.png	77b3fdd8ffee438404fdeef85a9a41ae4dbb8ea5	D: crowdgpt.png	onboarding
+24	77996817538e4f6e8834e1707cfcbd721927cffe	2026-08-19T08:55:43+02:00	Vxtzq	Add files via upload	067a9c8812bef98d562a8e8750c520ccaad8dc8a	A: crowdgpt.png	onboarding
+25	d2120c93cae5d54c330ed7d467ab4a026bb270ae	2026-08-19T08:55:55+02:00	Vxtzq	Delete crowdgpt.png	77b3fdd8ffee438404fdeef85a9a41ae4dbb8ea5	D: crowdgpt.png	onboarding
+26	7f77412c6dc896f2af8052134f4c0f983d1fce57	2026-08-19T08:56:08+02:00	Vxtzq	Add files via upload	54553fc149f97e5632c1cdcb3d5bc479c54e62ec	A: logo.png	onboarding
+27	3150446eae3b1b93af082415f473c557f5915cef	2026-08-19T08:56:18+02:00	Vxtzq	Update README.md	f8ab58930d8e605383557533e46a7b36b3fb481e	M: README.md	onboarding
+28	5cebbfaf82c78d564bd9e8e49b33e7ce39412fd3	2026-08-19T09:17:38+02:00	Vxtzq	Update README.md	97ce773685977a174f6547ea876d5e14cb7d7271	M: README.md	onboarding
+29	4eb2a7d01f7d7ab0024b2376d8f9631d276e49de	2026-08-19T09:17:55+02:00	Vxtzq	Update README.md	f738a2b493063657783e2ad68fd5712ff449b72c	M: README.md	onboarding
+30	5f55fc1234f1cd9a40acb79a724dde24c6e6b7ea	2026-08-19T09:18:15+02:00	Vxtzq	Update README.md	8941fff3b91107ebb7776eda755af6707c589079	M: README.md	onboarding
+31	e87eaad8ba1d4968d25f67670696980a87a21dcc	2026-08-19T09:18:23+02:00	Vxtzq	Update README.md	6c41fd19aa7987dcd75351cd5f54357e1dd9a76a	M: README.md	onboarding
+32	bda8062fb7b00b4a5b11eadcb71c21ac0edbfb4c	2026-08-19T09:18:56+02:00	Vxtzq	Update README.md	252138184c58d682ec36e387ba8f53b280393544	M: README.md	onboarding
+33	0b8150b49681fc9dec21d52143aefe1202b3a181	2026-08-19T09:19:09+02:00	Vxtzq	Update README.md	6526a9f0db8bf2655a81d9b9c26a566160b3575f	M: README.md	onboarding
+34	eea515fdb39719a8b49c8a6230116f9caeaca778	2026-08-19T09:19:59+02:00	Vxtzq	Update README.md	252138184c58d682ec36e387ba8f53b280393544	M: README.md	onboarding
+35	b6143fd503504e8bd1fbd6f5902c8243dc1dd925	2026-08-19T09:20:20+02:00	Vxtzq	Update README.md	6ab3faaa73774ad7096ec4d218f8ce7033a5742d	M: README.md	onboarding
+36	95cfa23ed07579838dca042b96fa08fc4399306a	2026-08-19T09:21:30+02:00	Vxtzq	Update README.md	a2a1d2348ab08ff378d6960c20127811624975ea	M: README.md	onboarding
+37	b3267e1caee1304c51380ae891298832548b8e33	2026-08-19T09:26:27+02:00	Vxtzq	Create requirements.txt	f202be54982928573713d969950dd07bbfe8d4af	A: requirements.txt	dependencies-and-guide
+38	7fcb678f85b4f80018db456635e3f3f792c51acb	2026-08-19T09:26:52+02:00	Vxtzq	Create requirements_cuda.txt	a921f50bbd6416c23aa5a9f262ec9a077e87dc2f	A: requirements_cuda.txt	dependencies-and-guide
+39	9009f5decd5dc9120a3781874c7b245d62c19948	2026-08-19T09:27:11+02:00	Vxtzq	Create requirements_rocm.txt	29babef84389e14aee4614d8e598604eb11f0ae7	A: requirements_rocm.txt	dependencies-and-guide
+40	ad36ac7537c8c13fd8078ec0cae1472909cf9820	2026-08-19T09:27:28+02:00	Vxtzq	Create requirements_directml.txt	f54728187ad3c1004b96c0a8297f8e770e0da48e	A: requirements_directml.txt	dependencies-and-guide
+41	16c9b0d5f40e24cf78ade4e9563408e766e34ba9	2026-08-19T09:28:01+02:00	Vxtzq	Update README.md	35e7cc232dc25268c42ee6af96ec47cf04984386	M: README.md	dependencies-and-guide
+42	d703f0345c82bea5e18b3eb6b7d5eaff60e6efd4	2026-08-19T09:29:21+02:00	Vxtzq	Create t	600b2754c4e6195f20d1e8abcf3bf9660ec9cf2d	A: res/t	dependencies-and-guide
+43	addf77fa621aa74731f69fe9096eb958e03dc637	2026-08-19T09:29:42+02:00	Vxtzq	Add files via upload	19b52ced42942f85ea1d1088795cbf3e43bb2f54	A: res/logo.png	dependencies-and-guide
+44	2b0b61c5d4464f57cfe5847a17d967eca5923f68	2026-08-19T09:29:55+02:00	Vxtzq	Update README.md	be0c1232d7af8403b89116c66297b60773a76750	M: README.md	dependencies-and-guide
+45	a736dc1047bce75f21465e5d53c1d04305e4a713	2026-08-19T09:30:04+02:00	Vxtzq	Delete logo.png	8865707058993b3268aa83078b1518cb5ef758fc	D: logo.png	dependencies-and-guide
+46	a8cc51bc445284e1295f2664b7207e0373eee489	2026-08-19T09:31:01+02:00	Vxtzq	Update README.md	8865707058993b3268aa83078b1518cb5ef758fc	(no tree changes)	dependencies-and-guide
+47	3bdcb56f29f9c6e3d9bafad68c126f1ad4db5961	2026-08-19T09:31:36+02:00	Vxtzq	Update README.md	a75b107a7bf072aa30cb1717c882b0a1d272dd39	M: README.md	dependencies-and-guide
+48	c58884052b3c94ba938f33d01eac171156ef2de0	2026-08-19T09:32:46+02:00	Vxtzq	Create easy_install.md	1ef6534992f0203b059233842e3f66f71419fc10	A: easy_install.md	dependencies-and-guide
+49	967769d536c9374217f0955ff34d13718404c1b3	2026-08-19T09:33:47+02:00	Vxtzq	Update README.md	6021f1c2d0f570dde4ca84a8fb11bbaf1e1f595b	M: README.md	dependencies-and-guide
+50	e8c9c9bf77a647ac96029fa582b754c4fd216b8a	2026-08-19T09:34:00+02:00	Vxtzq	Update README.md	ebbc63c78e6627714e89894b79d746d73a697b25	M: README.md	dependencies-and-guide
+51	72aead67aad6095fb807eb0d914f6a365eb8f0ea	2026-08-19T09:34:15+02:00	Vxtzq	Update README.md	b12724fa2579ee1efc66518550b48bad497bcd7a	M: README.md	dependencies-and-guide
+52	ee47ae49471f81d402d53eb2a112bb6e84a579a4	2026-08-19T09:34:23+02:00	Vxtzq	Update README.md	22ca67ef05f1ef9131a18bc9f83d71bbb0297626	M: README.md	dependencies-and-guide
+53	810e22af3105a3a6215be2c6b4dc29814957afcc	2026-08-19T09:34:44+02:00	Vxtzq	Update README.md	237de25f6b3b2e6cbc85ab7eeacb22edceb051a5	M: README.md	dependencies-and-guide
+54	002e4d1be36d405005499a0d25a20f66e9f2eb88	2026-08-19T09:34:59+02:00	Vxtzq	Update README.md	33ddfdf34b1515d894d577c788b4395b29906a94	M: README.md	dependencies-and-guide
+55	888395808f3ead320b6d09a00d7293d6641452a9	2026-08-19T09:43:31+02:00	Vxtzq	Update README.md	e567f5f2b6cc401f23ae97364d68b1d893eb3f7d	M: README.md	project-readme
+56	1d75e053a65c5c828edf5e6d8e189d1f1b58a5ab	2026-08-19T09:55:19+02:00	Vxtzq	Update README.md	133813ca8a4593b0078816452f073494ccb9a13b	M: README.md	project-readme
+57	5ddafc529928c92dd3c8d9c0e166bfca50e3025b	2026-08-19T09:56:33+02:00	Vxtzq	Update README.md	353cf91ab3aa3f31e7fd97bf1f13ee85d044a614	M: README.md	project-readme
+58	632d03078d7b4afb81c1039724ee7527684ada46	2026-08-19T09:57:19+02:00	Vxtzq	Update README.md	9ddc0b31be79f37480ddf0b403aea3b7b48f756d	M: README.md	project-readme
+59	192e8c31b2375d1b7c122bbd37cc8edabec48acb	2026-08-19T09:58:38+02:00	Vxtzq	Update README.md	c066cf9c8ef6b3c444f81b7c2a36fd2b8fda26b2	M: README.md	project-readme
+60	ef5572a9e3665758123dfe364535035d7e39d47d	2026-08-19T09:58:56+02:00	Vxtzq	Update README.md	a5ca7952bcdcaa784fc96502f82746818ef2ef58	M: README.md	project-readme
+61	ae408c833930231e08c7d2c7906dc359678c0f2e	2026-08-19T10:02:05+02:00	Vxtzq	Create DATA.md	b47c4b47068ec7dac8f7f95a442ace0ebb66683c	A: DATA.md	data-and-docs
+62	c8ec8c68f4a60b2621e4337634327ec86d464192	2026-08-19T10:02:44+02:00	Vxtzq	Update client.py	c1bd49f3f4cb268d35450e5fc99736f1a72c80da	M: client.py	data-and-docs
+63	962b1429155b1abe0bf910d664f810691208bbce	2026-08-19T10:08:34+02:00	Vxtzq	Update DATA.md	c85dfc2bc3e426cd4c25c554a65d4b29d36e0b67	M: DATA.md	data-and-docs
+64	3eca990781ee466e5bdc778ae65b3a09f2e11a8a	2026-08-19T10:10:23+02:00	Vxtzq	Update DATA.md	08fe052a96bf35746653880fc26df2a74b1497e8	M: DATA.md	data-and-docs
+65	c50f98281b992417196d663124588295b1e19c90	2026-08-19T10:12:38+02:00	Vxtzq	Update README.md	8f2a547965e6a0eb3b39d5de87eccfb995a9b471	M: README.md	data-and-docs
+66	c9f38c2bb090596f4b437eabc9bc7b0a24326daa	2026-08-19T10:14:07+02:00	Vxtzq	Update README.md	8afd331fe7857d1db9e756ac1c081f7df5ead6a7	M: README.md	data-and-docs
+67	0f0bb5260cad48d95aafe33551ee31e9b24297b4	2026-08-19T10:14:36+02:00	Vxtzq	Update README.md	2ac83b13ed99d82043f3d697a1429e8f963a9905	M: README.md	data-and-docs
+68	60296a41005fdc8403e2ac7608faadd56df2f3c3	2026-08-19T10:15:28+02:00	Vxtzq	Update README.md	255d8aa827df902e9669222839242e340f4742dd	M: README.md	data-and-docs
+69	23db8197c8cb3b78c3216bb4a25717b336d9ad48	2026-08-19T10:15:40+02:00	Vxtzq	Update README.md	008c00b4f8e8ddd4e72103ab9a362b01ce3e2862	M: README.md	data-and-docs
+70	2749351f4785a7735cd57aebd5d1a9c106cf6fb4	2026-08-19T10:16:16+02:00	Vxtzq	Update README.md	e5313cd4cb9b1e7facfdb66c72b7dc4587a33041	M: README.md	data-and-docs
+71	43aa374daf945e838031ad627ce75db993a3f154	2026-08-19T10:16:30+02:00	Vxtzq	Update README.md	241314125298dcc35299e8ec62553f9737e5deb0	M: README.md	data-and-docs
+72	4874d62bded18e8f913f80c589ededd2d32588fb	2026-08-19T10:17:39+02:00	Vxtzq	Update README.md	f39003daf278417142a22f659d11f2240c2de9cb	M: README.md	data-and-docs
+73	d2a38c943a34bd293402da35821354979192c9fb	2026-08-19T10:17:50+02:00	Vxtzq	Create a	d6fdb91886e05ee26d5a5df1ac1ba29d3a4f2da8	A: docs/a	data-and-docs
+74	86b12488ad60e90444c2e4498c23cafbfa4ad985	2026-08-19T10:18:04+02:00	Vxtzq	Create DATA.md	5dc6a3894db56af19af5ff3657e20fee16ba6d30	A: docs/DATA.md	data-and-docs
+75	0ef2866f5f07b92d75d5e75a30dabd9fdf89851e	2026-08-19T10:18:23+02:00	Vxtzq	Create easy_install.md	e5a8941886442e0101146f1e4b12c89b7ed6055b	A: docs/easy_install.md	data-and-docs
+76	3592265e0146bca1128f75b9b555e7ddb75d9540	2026-08-19T10:18:32+02:00	Vxtzq	Delete docs/a	e1b3eb39daa4b2cca35c1722b5b6510605974df0	D: docs/a	data-and-docs
+77	f220f2a1500f7414517821c4add64eb4b1560578	2026-08-19T10:18:41+02:00	Vxtzq	Delete easy_install.md	92dec3123d1e15a93ae084a355db43e5048a1faf	D: easy_install.md	data-and-docs
+78	43ee8ff2945a8e60dcdaaec87def0339369eff3f	2026-08-19T10:18:51+02:00	Vxtzq	Delete DATA.md	e882483807888cf65559cb5ba643b3177663fd96	D: DATA.md	data-and-docs
+79	0ab1bc3fb2369112071814027564ad061c7bc199	2026-08-19T10:26:42+02:00	Vxtzq	Update README.md	059e5b1860e3f275dcf7e4fbc53d9e0557966847	M: README.md	domain-edits
+80	48d36096355754b6ff0beef12971d5c218ae501b	2026-08-19T10:27:14+02:00	Vxtzq	Add files via upload	e5c95d7528b50f96b441fea9d8df1f081d6fecfc	A: res/logo_org.png	domain-edits
+81	0c773908e4e2fc6b6e121115bdc24124a6e13317	2026-08-19T10:27:32+02:00	Vxtzq	Delete res/t	f0dea37f77c51450bf5476ddabb8acaae9b6bec6	D: res/t	domain-edits
+82	76566c46c83d145088f14c654cde449acbd9e1d6	2026-08-19T10:27:43+02:00	Vxtzq	Update README.md	1378cf791e4842714008b6271f1d3a4189a5fe02	M: README.md	domain-edits
+83	4b84e917638d4e293317f497edf72b0f0753da43	2026-08-19T10:34:06+02:00	Vxtzq	Update README.md	e6db449927940d545b4f2d36df65d3d6502d9308	M: README.md	domain-edits
+84	a314333e1f768600bc066cbdd6659ef655dcbfa2	2026-08-19T10:34:47+02:00	Vxtzq	Update README.md	e6db449927940d545b4f2d36df65d3d6502d9308	(no tree changes)	domain-edits
+85	49c148fcb812df38b1e398e5a5b6147d99cd8d05	2026-08-19T10:35:11+02:00	Vxtzq	Update README.md	5d253af3a10d7b24e1ece651bee50b2aa9158b2b	M: README.md	domain-edits
+86	73941980fc6a93f1fff0a18d75854d70bec719fe	2026-08-21T12:23:19+02:00	Vxtzq	Update README.md	bf229105635cc14158b404f309028c5f6e1734e9	M: README.md	banners-and-positioning
+87	1c1aa717324776cb16b00ff1a7d1329a48947289	2026-08-21T12:23:50+02:00	Vxtzq	Add files via upload	59821ec1d94a12022871857677a1cf2b1d90ddd9	A: res/logo-dark.png; A: res/logo-light.png	banners-and-positioning
+88	f45c4517f06e696ca74798ad2f740150ed851317	2026-08-21T12:24:24+02:00	Vxtzq	Delete res/logo.png	0142f20fdd142e3fe64e8ede510ff75359a846d1	D: res/logo.png	banners-and-positioning
+89	eceaa04982647804718d0262c991ae5e62d7911d	2026-08-21T12:26:06+02:00	Vxtzq	Update README.md	f30bae70f6ded20bd007034dd0a05cfbcfa382ed	M: README.md	banners-and-positioning
+90	85b7faf75ff61a07ff5e03561797443179cace23	2026-08-21T12:28:08+02:00	Vxtzq	Update README.md	682ccfee72ae72ba05ef3cae7b2c510b8a06f76a	M: README.md	banners-and-positioning
+91	6a54502bf41aa22e07d543a17affe0c4a57dd35f	2026-08-21T12:28:38+02:00	Vxtzq	Update README.md	2220fbbf30de4e19636f4f8f83284be6b96e800a	M: README.md	banners-and-positioning
+92	301d443da7fc78bf897805ef4af13c0b2824c6b3	2026-08-21T12:29:36+02:00	Vxtzq	Update README.md	54f27e2fa17b8bd942ddf159081eff26d5652d96	M: README.md	banners-and-positioning
+93	2660c2917d4ab7fd6d0d190eaa3768e99a628d5d	2026-08-21T12:29:52+02:00	Vxtzq	Update README.md	a268c05e3a74f9e351346ca92d06e7c25784a7c5	M: README.md	banners-and-positioning
+94	0489e647f8bd8d8a29cdf0826f9664269dd9954d	2026-08-21T16:08:40+02:00	Vxtzq	Update README.md	02f7b9e241d3bf960f563364f5af966518876a3a	M: README.md	banners-and-positioning
+95	42f32413dadab1722b6de8cff1818bca6b79ab3d	2026-08-21T16:29:06+02:00	Vxtzq	Update README.md	ebca40a26fc9307afb9df57d3873a214769c39c0	M: README.md	status-badge
+96	09531dd55c5f9df4b480cca0425cc52b705c0b5b	2026-08-21T16:38:19+02:00	Vxtzq	Update README.md	0efac4ea1f7356077ab1cda8e13f5dc0e1649712	M: README.md	status-badge
+97	004b2a1b23db69493fa83f813000e9d619fbebf1	2026-08-21T16:39:31+02:00	Vxtzq	Update README.md	20fa3577b94c4615b9bed817f53f201cbec3630a	M: README.md	status-badge
+98	93e63640b186eaba5e306aa4f8763d35790ae4a7	2026-08-21T16:39:47+02:00	Vxtzq	Create tokens.json	a138c55588b43c39dec38d7997fc1d80cd72701a	A: res/tokens.json	status-badge
+99	268200c038a07b485d04d793b742c12a369d73c8	2026-08-21T16:40:06+02:00	Vxtzq	Update README.md	073c85592bb000c6433ad336ce0908f8a056fe10	M: README.md	status-badge
+100	2cb907f42bd641de03dd27e25605084e385f43e0	2026-08-21T16:41:48+02:00	Vxtzq	Update README.md	7527f3560b866be7e9acfdbc4f89ab0ae284b624	M: README.md	status-badge
+101	eabcf922db88836f46502274da57d30e0ae160ee	2026-08-21T17:36:00+02:00	Vxtzq	Add files via upload	0c275aa3d100a1089bfa9435294b376418d678aa	A: res/index.html; A: res/logo-black.svg; A: res/logo-white.svg	website

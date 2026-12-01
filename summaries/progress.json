@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "source_log": "log.txt",
+  "source_log_sha256": "1e45ba9233360e47abc10f983c2d63e1183c9779be321ac7651a6ddd3b66ebd8",
+  "traversal": "Reverse the commit records in log.txt; preserve file order, including merges.",
+  "total_commits": 1248,
+  "reviewed_through_ordinal": 101,
+  "reviewed_commit_count": 101,
+  "additional_checkouts_this_pass": 100,
+  "last_reviewed_sha": "eabcf922db88836f46502274da57d30e0ae160ee",
+  "last_reviewed_author_date": "2026-08-21T17:36:00+02:00",
+  "next_ordinal": 102,
+  "next_sha": "6a58dcebf8e7a76fa04f70967e47730eea6c28b5",
+  "next_subject": "Update README.md",
+  "remaining_commit_count": 1147,
+  "historical_working_copy": "../c1 (relative to c2 repository root)",
+  "historical_working_copy_head": "eabcf922db88836f46502274da57d30e0ae160ee",
+  "historical_working_copy_clean": true,
+  "narrative": "summaries/001-0101-first-client-and-public-face.md",
+  "commit_ledger": "summaries/001-0101-commits.tsv",
+  "verification": {
+    "checkout_order_confirmed_in_reflog": true,
+    "linear_parent_chain_for_reviewed_entries": true,
+    "documentation_move_blobs_identical": true,
+    "narrative_sha_references_resolve_within_reviewed_entries": true,
+    "application_runtime_tested": false,
+    "binary_image_visuals_reviewed": false
+  }
+}
