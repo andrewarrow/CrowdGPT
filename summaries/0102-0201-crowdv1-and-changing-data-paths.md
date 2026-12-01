@@ -230,71 +230,26 @@ one-command snippets to launch `client.py`, following the manual correction at
 evidence of a new intended data source, not an inspection of that external file.
 The separate `docs/DATA.md` and `docs/easy_install.md` remain unchanged.
 
-## #186–#201: Local chunks and CDN status, with an unfinished website rewrite
+## #186–#208: Local chunks and status, continued in chapter three
 
-**August 24, 19:55–23:01.** Two changes proceed together: where the worker gets
-training data, and where the public page gets progress information. This group
-is **open across the pass boundary**; #201 is not a completed rollout.
+The canonical account of this cross-pass sequence is now in
+[chapter three, #186–#208](0202-0301-engram-rounds-and-desktop-client.md#186208-local-chunks-prove-temporary-the-website-regains-its-missing-views).
+At the end of this earlier pass (#201, August 24, 23:01), the client required
+local chunks and the website lacked five views and its interaction handlers.
+The next pass follows the restoration of those views and automatic data
+acquisition. Neither should be assumed complete at this earlier snapshot.
+The [ledger here](0102-0201-commits.tsv) still counts #186–#201 once; the next
+ledger starts at #202.
 
-The website first changes its home-page model description to 0.6B (#186).
-`d1d8173` (#187) introduces a five-number strip with literal values—4,281
-participants, 73 active GPUs, 1.82T tokens, a 4.3% loss decline, and 0.004%
-personal contribution—and uses those numbers as API-field fallbacks. Those
-numbers do not establish actual training activity. `ddfe8aa` (#188) replaces
-initial values with dashes and missing API fields with zero, removing the
-invented positive fallbacks.
+## Earlier-pass handoff and evidence (#201)
 
-There is also a consequential omission in #187: the install, protocol, status,
-contributors, and contact view markup disappears. Literal comments say to
-paste the omitted views back. #188 compresses the HTML/CSS and retains a comment
-claiming those views remain, but **only `view-home` actually exists**. The nav
-still names all six views. At #188 the router can hide home without finding a
-replacement, and stats code still references removed status elements. This is
-a source-visible incomplete rewrite, not merely cosmetic cleanup. Nothing in
-this pass restores those views.
-
-Meanwhile, `0bb3fe8` (#189) replaces HTTP dataset range fetching with local
-`chunks/chunk_*.bin` discovery. Files are sorted, interpreted as `uint32`, and
-read sequentially from the requested starting index, wrapping through the local
-list. A missing collection raises `FileNotFoundError`. #190 temporarily makes
-the now-unused dataset URL a directory URL; #191 explicitly passes `chunks_dir`;
-`cb49b18` (#192) removes the URL and HTTP retry helper and updates the description
-to local shards. #193 is empty. This reverses the previous network-streaming
-data acquisition while retaining sequential local sampling. The tree contains
-neither chunk files nor a chunk downloader at this stopping point.
-
-`096b281` (#194) changes website global stats to request
-`https://huggingface.co/Vxtzq/Crowd-v1/resolve/main/status.json`, with direct
-`/api/stats` fallback. It briefly computes personal contribution through
-`/auth/me` using an assumed storage token. The source does not include a login
-UI, a `status.json` publisher, or evidence of that remote file's contents.
-This is the first reference to a CDN status feed in the inspected history;
-the README's separate Shields JSON remains a static zero.
-
-That script replacement also removes the view router, theme-asset updater, OS
-tab handlers, and terminal-copy function while leaving their markup/styles in
-place. #196–#197 remove personal contribution from the main display and fetch
-path; #198 changes the strip to four columns. The direct-API fallback still
-references the removed contribution element. At `12dd308` (#201), the home
-connection-status line and its updates are removed too. The remaining homepage
-requests data, but these diffs do not establish a fully restored site or working
-navigation. No browser runtime check was performed.
-
-On the worker side, `1e6028b` (#195) separates model/dataset repository constants
-without implementing dataset downloads. It also accidentally drops `parser.`
-from the sequence-length argument declaration; `7116b79` (#200) restores it.
-`f2e1cf3` (#199) finally repairs both README launch examples to `python client.py`.
-The older shortcut guide still uses `crowdgpt.py`, so onboarding is only partly
-reconciled at the end of this pass.
-
-## Handoff and evidence
-
-The last reviewed entry is **#201,
+The stopping point for this earlier pass was **#201,
 `12dd3087b8f7c16b8a18a1dc06a60010fe0757cb`**, dated
 **2026-08-24T23:01:23+02:00**. The next entry is **#202,
 `d066b87b9064aa2ee4713e81af00be564dfcd9b8`**, `Update client.py`.
-There are **1,047 entries remaining**. `../c1` is clean and detached at #201;
-the notes checkout stays in `c3` and no commit or push was made.
+There were **1,047 entries remaining** at that handoff. `../c1` was clean and detached at #201;
+the notes checkout stayed in `c3` and no commit or push was made.
+For current progress and checkout position, use [the index](README.md).
 
 The original questions now have partial answers: a substantive protocol account
 appears inside HTML, credentials gain a client implementation, model scale
@@ -304,12 +259,13 @@ only explicit client backends, and no coordinator source has appeared. The last
 tree has 19 files, including `LICENSE`, the docs-hosted page/assets, and the
 local-data client, but no tests, tokenizer files, data chunks, or status publisher.
 
-**Continue the final group before choosing a new narrative boundary.** Does
+**Earlier-pass continuation questions (answered forward in chapter three).** Does
 the worker regain automatic data acquisition, and how are chunks/tokenization
 provisioned? Are the removed website views and interaction handlers restored?
 Does a status publisher or coordinator enter the repository? Is HF/cache model
-versioning made explicit as architecture and vocabulary change? These are open
-questions, not claims about what the next commit implements.
+versioning made explicit as architecture and vocabulary change? These were open
+questions at #201, not claims about what the next commit implements. The
+[continued account](0202-0301-engram-rounds-and-desktop-client.md) follows them.
 
 Verification for this pass checked the log's SHA-256 and all checkpoint
 positions, the existing ledger prefix, and all 100 new commit objects/parents.

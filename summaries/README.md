@@ -8,21 +8,22 @@ implemented behavior from documentation claims and illustrative numbers.
 
 - Source: [`../log.txt`](../log.txt), **1,248 commits**; its verified SHA-256 is
   saved in [progress.json](progress.json).
-- Reviewed: **#1–#201**, August 18–24, 2026 (recorded `+02:00` dates).
-- Latest pass: **100 new entries, #102–#201**, individually checked out in `../c1`
+- Reviewed: **#1–#301**, August 18–September 26, 2026 (recorded `+02:00` dates).
+- Latest pass: **100 new entries, #202–#301**, individually checked out in `../c1`
   relative to this `c3` workspace. No historical source files were edited.
-- Stopped at: **`12dd3087b8f7c16b8a18a1dc06a60010fe0757cb`** (#201),
-  `2026-08-24T23:01:23+02:00`.
-- Next: **`d066b87b9064aa2ee4713e81af00be564dfcd9b8`** (#202), `Update client.py`.
-- Remaining: **1,047 commits**. No entries after #201 have been reviewed.
+- Stopped at: **`8a03218af295d4090add912dcdfd95d0b1508f0e`** (#301),
+  `2026-09-26T19:26:37+02:00`.
+- Next: **`bb11592a19d2494165349189ef1d94890e8969b0`** (#302),
+  `Update labels and descriptions in index.html`.
+- Remaining: **947 commits**. No entries after #301 have been reviewed.
 
-`../c1` is clean and detached at #201. Keep this notes checkout in place.
+`../c1` is clean and detached at #301. Keep this notes checkout in place.
 After checking the working-tree status, the next historical checkout from `c3`
 is:
 
 ```sh
 git -C ../c1 status --short --branch
-git -C ../c1 checkout d066b87b9064aa2ee4713e81af00be564dfcd9b8
+git -C ../c1 checkout bb11592a19d2494165349189ef1d94890e8969b0
 ```
 
 ## Chapters and ledgers
@@ -30,15 +31,16 @@ git -C ../c1 checkout d066b87b9064aa2ee4713e81af00be564dfcd9b8
 | Chapter | Narrative coverage | Newly counted entries | Ledger |
 | --- | --- | --- | --- |
 | [First client and public face](001-0101-first-client-and-public-face.md) | #1–#101; #101 points to its continued account | #1–#101 | [001-0101-commits.tsv](001-0101-commits.tsv) |
-| [Crowd-v1 and changing data paths](0102-0201-crowdv1-and-changing-data-paths.md) | #101–#201; combined website rollout starts in the preceding pass | #102–#201 | [0102-0201-commits.tsv](0102-0201-commits.tsv) |
+| [Crowd-v1 and changing data paths](0102-0201-crowdv1-and-changing-data-paths.md) | #101–#185; #186–#201 points to its continued account | #102–#201 | [0102-0201-commits.tsv](0102-0201-commits.tsv) |
+| [Engram, rounds, and the desktop client](0202-0301-engram-rounds-and-desktop-client.md) | #186–#301; completes the preceding pass's data/site transition | #202–#301 | [0202-0301-commits.tsv](0202-0301-commits.tsv) |
 
 Narrative ranges can overlap when a story crosses a pass boundary. Ledger rows
-do not: together these two ledgers cover exactly #1–#201 once each.
+do not: together these three ledgers cover exactly #1–#301 once each.
 
 ## First chapter at a glance
 
 This is earlier-pass coverage, retained for navigation; the current stopping
-point is #201 above.
+point is #301 above.
 
 | Entries | Historical development | Anchor commit(s) |
 | --- | --- | --- |
@@ -55,6 +57,9 @@ point is #201 above.
 
 ## Second chapter at a glance
 
+This is earlier-pass coverage; the final group's canonical account continues
+in chapter three.
+
 | Entries | Historical development | Anchor commit(s) |
 | --- | --- | --- |
 | #101–#118 | Website copies unchanged into `docs/`, domain setup, badge zero, blank architecture file | `eabcf92`, `8bf268c`, `3912b06` |
@@ -64,26 +69,44 @@ point is #201 above.
 | #161–#167 | ~502M client, optional auth, HF weight bootstrap/cache, sequential remote data | `9cdbcf3`, `866a043`, `97f3399` |
 | #168–#170 | Website API moves to HTTP port 5006 and gains hosting credit | `6dfb0b3` |
 | #171–#185 | v0.2: larger vocabulary, ~657M architecture, token-width corrections, FineWeb URL | `f72c1e1`, `47295d1`, `e58970b`, `d109ab1` |
-| #186–#201 | Local chunk requirement, HF status reference, partial website rewrite and launch fixes | `d1d8173`, `0bb3fe8`, `096b281`, `12dd308` |
+| #186–#208 | Local chunks, HF status, incomplete page, then restored views and range streaming; continued in chapter three | `0bb3fe8`, `096b281`, `1c9637a`, `8ffd3cd` |
+
+## Third chapter at a glance
+
+| Entries | Historical development | Anchor commit(s) |
+| --- | --- | --- |
+| #186–#208 | Views/handlers restored; local-only data gives way to prefetched HF ranges | `1c9637a`, `157994e`, `8ffd3cd` |
+| #209–#222 | More backends, checkpointing/chunking, 8-bit optimizer option, sparse experiment then dense BF16 uploads | `b065b8e`, `12ea4d8`, `bec13d7`, `5cccbd2` |
+| #223–#225 | Mobile menu and HF-first leaderboard | `a81491a`, `1bd7b08` |
+| #226–#237 | Engram table and gradient-path repairs; Windows/Unix installers | `508251e`, `6bb4f0a`, `bbf0173`, `41476ae` |
+| #238–#252 | Timed rounds, heartbeats, global Engram loading, upload deadlines | `1051a47`, `8e9e457`, `a3fdfeb`, `3809771` |
+| #253–#264 | Accumulation experiments and adaptive 128K default; repeated website treatments | `8f55066`, `cb1305c`, `3e7dfd1` |
+| #265–#282 | Logo replacements/copies, partial data-guide update, public messaging | `0d5e0d8`, `e632205`, `af24744` |
+| #283–#292 | v0.4: unchanged CLI rename plus 1,582-line desktop client and launch-doc edits | `b723fcc`, `9cfcf2d`, `a164ce2` |
+| #293–#301 | Architecture note identifies closed server; GPLv3 text replaces MIT; copy continues | `243491e`, `89da6c8`, `8a03218` |
 
 ## Continuation and verification
 
-**The final #186–#201 group is open.** The website has lost five views and later
-its interaction handlers while retaining their navigation markup. The client
-now requires local `chunks/chunk_*.bin`, with no downloader or data in the tree.
-Read that group's continuation questions before grouping the next entries.
-Do not assume either migration is complete just because this pass stops here.
+**The v0.4 rollout and public-description sequence remains open.** The GUI's
+required `webview` import lacks a requirements entry, its backend-switch dialog
+promises a restart that the handler does not launch, and its `localSteps` counts
+micro-steps while the CLI counts optimizer steps. The architecture note says
+the coordinator source is closed; no server or publisher appears. README/site
+still advertise MIT after the GPLv3 file replacement. Follow these questions
+in chapter three before choosing the next narrative boundary.
 
 The latest pass verified the input digest, checkpoint positions, all commit
-objects, actual parent chain, exact 100-checkout reflog sequence, identical
-website copies and renames, and all four empty commits. Validation also checks
+objects, actual parent chain, exact 100-checkout reflog sequence, unchanged CLI
+rename, identical logo copies/reupload, restored trees/page blob, and all six
+empty commits in #202–#301. Validation also checks
 combined ledger coverage, SHA references, summary groups, local note links,
 JSON/TSV readability, and checkpoint arithmetic. There were no context
 re-checkouts; earlier source was reread using `git show`.
 
-These are source-history notes. No historical application, browser, coordinator,
-training job, or remote HF artifact was run/contacted, and binary asset visuals
-were not reviewed. The new parameter counts are calculations from source shapes.
+These are source-history notes. No historical application, browser, desktop
+window, installer, coordinator, training job, or remote HF artifact was
+run/contacted, and binary asset visuals were not reviewed. Parameter counts are
+calculations from source shapes; training totals and performance remain claims.
 
 Use [progress.json](progress.json) as the authoritative resume position, not
 `c1`'s HEAD alone. Traverse the exact reversed-file order, inspect each actual

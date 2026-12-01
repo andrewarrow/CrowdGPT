@@ -1,0 +1,101 @@
+ordinal	sha	author_date	author	subject	tree_sha	changed_paths	summary_group
+202	d066b87b9064aa2ee4713e81af00be564dfcd9b8	2026-08-24T23:06:24+02:00	Vxtzq	Update client.py	54636883506eb92834ea77f7152935f423ba93b1	M: client.py	local-data-and-status
+203	61c1bb30f1004984a69dde61eb6e9fccd5c4967c	2026-08-24T23:14:01+02:00	Vxtzq	Update client.py	54636883506eb92834ea77f7152935f423ba93b1	(no tree changes)	local-data-and-status
+204	1c9637afb51bc592d559e35c576c2c6638370650	2026-08-24T23:19:43+02:00	Vxtzq	Update index.html	7708435d96bac8e6ac18aaf0c8ded4c850402b0f	M: docs/index.html	local-data-and-status
+205	7849e6f84ac1c6522fd2187911a1a8ec220727ee	2026-08-24T23:22:06+02:00	Vxtzq	Update index.html	598a0c66f9668958cc06d997481f7df25ea98030	M: docs/index.html	local-data-and-status
+206	e374f29eb26685e3ff8aaf1cb43bfea350ed2743	2026-08-24T23:22:39+02:00	Vxtzq	Update index.html	8935a74f05c067abdb1199210a1cb497592e13e6	M: docs/index.html	local-data-and-status
+207	157994e2601ff59b2d93ec5d9ae8fb02f99ef515	2026-08-24T23:29:39+02:00	Vxtzq	Update client.py	f3c8896f5213b283d1960c505afbcdca046572f1	M: client.py	local-data-and-status
+208	8ffd3cd136e46b4dad188563ab4855e2aad39d28	2026-08-25T12:28:39+02:00	Vxtzq	Update client.py	5556e7a0cf83c7accd02cfb75ad39654bb2ac428	M: client.py	local-data-and-status
+209	b065b8ee837d2c4f4ca7a6419449053f8e6c05c4	2026-08-25T13:06:07+02:00	Vxtzq	Update client.py	c6bf996df6c353468b4274e08745a9f25decd25c	M: client.py	hardware-memory-and-transfer
+210	426a792ba33100f26368b3d5fb947649826bc767	2026-08-25T14:13:44+02:00	Vxtzq	Update index.html	6863f1bfc9adeba5309e41e61196fae07d10dcbb	M: docs/index.html	hardware-memory-and-transfer
+211	39fb4e5d1616fe56828f4c9f5ff3f8038ee6596f	2026-08-25T14:33:19+02:00	Vxtzq	Update README.md	52c26d58fa377a29d35d92ab819ba7401ffad1a5	M: README.md	hardware-memory-and-transfer
+212	175e9d342612c3448ffbdbc697c5a7aae7bfae3f	2026-08-25T14:33:46+02:00	Vxtzq	Update README.md	86962f36f0c27eb5398de1156dce99c397312e6b	M: README.md	hardware-memory-and-transfer
+213	12ea4d8255b9ba92883062be083c031cff05c6a5	2026-08-25T14:59:31+02:00	Vxtzq	Update client.py	253ad386a9f3f2a84c59c9a280a78e1356abde5a	M: client.py	hardware-memory-and-transfer
+214	a6c6e529d29ac159009d8a96fa6794cbee459a76	2026-08-26T10:47:33+02:00	Vxtzq	Update README.md	0f929a0793745707038ea8064e5ea4d0dd541c47	M: README.md	hardware-memory-and-transfer
+215	6bcccf7d8584b02bbcf7c1c741ca2e37bf4b3ab3	2026-08-26T10:58:37+02:00	Vxtzq	Update index.html	2813b3103192ae808d26e3f5c7f4cbd647131749	M: docs/index.html	hardware-memory-and-transfer
+216	d70703c83939f53f88e8531949116148b2450960	2026-08-26T15:19:18+02:00	Vxtzq	Update client.py	96835e852042450699cd39464b36121052ad11da	M: client.py	hardware-memory-and-transfer
+217	ba5cfc731b32e568a5533db1b08c55354f561d6a	2026-08-26T17:26:38+02:00	Vxtzq	Update client.py	1d893293046666e07aa1fb9189a8d84f928e02b7	M: client.py	hardware-memory-and-transfer
+218	76d9945d2a7461f474cd71a49e1ae2c0d4283faa	2026-08-26T21:09:24+02:00	Vxtzq	Update client.py	1d893293046666e07aa1fb9189a8d84f928e02b7	(no tree changes)	hardware-memory-and-transfer
+219	ba9de35eb3975bdda50bb88bca49cd2ea0f42a9d	2026-08-26T21:09:35+02:00	Vxtzq	Update client.py	1d893293046666e07aa1fb9189a8d84f928e02b7	(no tree changes)	hardware-memory-and-transfer
+220	290cccd5bdcca58d6b4e1f1b4092c4b753e8f002	2026-08-26T21:09:57+02:00	Vxtzq	Update client.py	1d893293046666e07aa1fb9189a8d84f928e02b7	(no tree changes)	hardware-memory-and-transfer
+221	bec13d724b676d63a4b6ad0cf7cbf31a8488df78	2026-08-27T00:10:08+02:00	Vxtzq	Update client.py	33670afbfc27fa133da1aff01c822d4eeeb6c885	M: client.py	hardware-memory-and-transfer
+222	5cccbd2634755f4ee215fd02ba9d02e63cb77658	2026-08-27T00:14:12+02:00	Vxtzq	Update client.py	6d41bf5b30689c79c11417b938694cdb6f466099	M: client.py	hardware-memory-and-transfer
+223	a81491a61016ae46a776f781b71f02515fc3389d	2026-08-27T00:47:10+02:00	Vxtzq	Update index.html	553a2792172b5511c17ff6282277796c64146c9b	M: docs/index.html	mobile-and-cdn
+224	1bd7b086db4eae0da8ae14ab02bb390db1602f43	2026-08-27T22:03:06+02:00	Vxtzq	Update index.html	e0d28eaa90397ac87b1f38f7076b89f7bbac3f74	M: docs/index.html	mobile-and-cdn
+225	44b53f71faaa6efd7a614967386e3c8883153c06	2026-08-27T22:39:24+02:00	Vxtzq	Update index.html	5abfc7fd649f73e677e340ee01444c2a90be0dbb	M: docs/index.html	mobile-and-cdn
+226	508251ed5243a1c86d7b9674754227083080b665	2026-08-27T22:58:57+02:00	Vxtzq	Update client.py	41c370da63b8f8259f8171c7198df635fa450502	M: client.py	engram-and-installers
+227	37cb35a458b6d12c21d60304e2f4b8bd9959a65a	2026-08-27T23:30:58+02:00	Vxtzq	Update README.md	8ce3485f6c1da17c166499b6d398fea45432a086	M: README.md	engram-and-installers
+228	4d105e8b50345d17c011e1274bdad63c8323e6b4	2026-08-27T23:32:02+02:00	Vxtzq	Update index.html	0c22567857869073ee2e0392ad60277f91004a3c	M: docs/index.html	engram-and-installers
+229	5c7571df434b02fb551eb12195af6c59ce4bf626	2026-08-27T23:32:26+02:00	Vxtzq	Update index.html	642254c6a281fa4713fb5624440585149b70b9a2	M: docs/index.html	engram-and-installers
+230	6bb4f0aa3b9860afe975c49060d48968b906a81e	2026-08-27T23:50:48+02:00	Vxtzq	Update client.py	b7409ae96ca624edf3e610c7fdd3810d2a066afd	M: client.py	engram-and-installers
+231	2f806c55949ffaa69b3737aaba28e26793a8bc50	2026-08-28T00:10:27+02:00	Vxtzq	Update client.py	1331c95a63570a04ac8169316797a27d9f828a5a	M: client.py	engram-and-installers
+232	9328a130b9e4b147941287f065110d98324aea45	2026-08-28T12:59:02+02:00	Vxtzq	Update client.py	fe06bb743b81f705ad2128ca824c0fa24e84f0c5	M: client.py	engram-and-installers
+233	a9ff3c855391d27a7582a83ed3e3fea5bf507852	2026-08-28T14:40:32+02:00	Vxtzq	Update client.py	de16681beecfdec750ee2c2b1068a94b31056fb0	M: client.py	engram-and-installers
+234	1da89a682793f3c7e8db841fec3313453f49fa30	2026-08-28T20:10:09+02:00	Vxtzq	Update index.html	da639e99467a1215063362237c0974dbf49b880d	M: docs/index.html	engram-and-installers
+235	bbf0173ae5ba5f4f514c92a5edd53d6b33cff25e	2026-08-28T20:22:08+02:00	Vxtzq	Add files via upload	71fd9284e174b6a2a7c26d835c98988034a808a6	A: install.bat; A: install.sh	engram-and-installers
+236	41476aed060f540e93de4bb77b8f6bc0aba19c98	2026-08-28T20:45:05+02:00	Vxtzq	Update client.py	31f92762a838ead547eafdb2609a35e385d6d6c3	M: client.py	engram-and-installers
+237	1fec2ab040ca8c2905f2040480d4a95b7449a6e6	2026-08-28T21:14:57+02:00	Vxtzq	Update client.py	a0f0df8af9d0638574911289aca9ac82788b488f	M: client.py	engram-and-installers
+238	1051a47af09b234fd74713f8e6a9596b49ba4ff0	2026-08-29T19:34:25+02:00	Vxtzq	Update client.py	1ea8ce8fe74153d6af913028ff5fd7ef2fcb50cd	M: client.py	timed-rounds
+239	3fff9e39a12b4a38fa7657bad098edc8a68342fd	2026-08-29T19:55:34+02:00	Vxtzq	Update client.py	7f69c4af820f77be069764e9e62a700f2b6c4cc1	M: client.py	timed-rounds
+240	8e9e45745550f3fb52a7c9ce296b540496590cb0	2026-08-29T20:10:33+02:00	Vxtzq	Update client.py	53254ba7158d1574112481aec280d73f66fc4ed8	M: client.py	timed-rounds
+241	f1d848bac7abc6ea95b4c5bce3adf0f595f4e8b3	2026-08-30T18:25:15+02:00	Vxtzq	Update client.py	a324e0cf988b563702be2389d129bd3d2d88d54d	M: client.py	timed-rounds
+242	7d54fe9b4f8486180d4783f68c6516ea084d9690	2026-08-30T18:26:13+02:00	Vxtzq	Update client.py	73467585322340e4082b10cf526ec80e06a82ad8	M: client.py	timed-rounds
+243	e0ca01bac3a74c5d3f360b39a73bd0d1d07553ea	2026-08-30T18:45:26+02:00	Vxtzq	Update client.py	70805c582686341183895e3bb45e6f00c8a67c1a	M: client.py	timed-rounds
+244	a3fdfeb15a5afcd6fd73eeb54c714ee98bd32746	2026-08-31T09:31:22+02:00	Vxtzq	Update client.py	f46ee2b3c1e8aadba2d3761ed80eb7745600068e	M: client.py	timed-rounds
+245	0f658fdec24ea83af0697b459137ff6b487d03bb	2026-09-04T22:31:00+02:00	Vxtzq	Update client.py	494124ebe2404a8c955433c46d974d8d10b060f0	M: client.py	timed-rounds
+246	660baaf1a046d96c39fccfb75be72cba7776c9a8	2026-09-05T09:59:39+02:00	Vxtzq	Update client.py	b4f933a263b0699382a69c9e3b9e352728f344b0	M: client.py	timed-rounds
+247	ca037c9b5b81aee1cdaa52e3bac95110908a9b7a	2026-09-05T16:19:39+02:00	Vxtzq	Update index.html	45d2a7e82cba4601104a93d4230494c99dfa8e61	M: docs/index.html	timed-rounds
+248	73f78527dd4b644955b7de93b4e5e35609c4c3e7	2026-09-06T15:37:45+02:00	Vxtzq	Update requirements.txt	0f79c18e91d374be007958b6c36824a9e9b42d3e	M: requirements.txt	timed-rounds
+249	f79123eab407baf1539b5eba2549a4f1fe7240ea	2026-09-06T15:38:04+02:00	Vxtzq	Add transformers to requirements	3d51380e53750432b7df6edd688e160b6e1b72f7	M: requirements.txt	timed-rounds
+250	1017d1ae4c1db0f04e0b6eb3b676ab6e1e123774	2026-09-06T16:33:56+02:00	Vxtzq	Update client.py	29080a2bfe10f40c34594c6acbd7e458c85db951	M: client.py	timed-rounds
+251	cf0a0157e6cb36ef3dd2e1cce86c706890029351	2026-09-06T17:55:28+02:00	Vxtzq	Update index.html	549f5f4b81546197034756dd2c7d86753ba2f642	M: docs/index.html	timed-rounds
+252	38097714e96a821791e8632b25b7589e48eb50ae	2026-09-06T18:34:33+02:00	Vxtzq	Update client.py	265e065ee321f9e6047604da1a1c8aeb406ef1b3	M: client.py	timed-rounds
+253	8f55066ba86d76c7270c66077e0bd9ecc5c19c44	2026-09-12T21:36:29+02:00	Vxtzq	Update client.py	3fceb4dba952d3c94f7be2582512b86f4fc283d4	M: client.py	adaptive-accumulation-and-web-rewrites
+254	7422be9ef673c58d101a3405f2f716a62272c803	2026-09-12T21:40:11+02:00	Vxtzq	Update index.html	84bf6fdb293439d7c385c1c06e4b9756fb9cffa3	M: docs/index.html	adaptive-accumulation-and-web-rewrites
+255	57edcce831ad4b6c0e6964eff57010ea04849f91	2026-09-12T22:02:57+02:00	Vxtzq	Update index.html	84c3d5fc9d48f6d281879ae013a3f4b1972cfa1d	M: docs/index.html	adaptive-accumulation-and-web-rewrites
+256	adc1f5840ad4ec2098b5d6e89a98576d9e6c2631	2026-09-12T22:16:56+02:00	Vxtzq	Update index.html	0fba0433962789b540bc580510e65af5f2eb99ae	M: docs/index.html	adaptive-accumulation-and-web-rewrites
+257	ce23647010d1bce1ab6055f1155ebc95a89b9b44	2026-09-12T22:50:01+02:00	Vxtzq	Update client.py	08fa8b9158a335103af476ce39976f94c996111f	M: client.py	adaptive-accumulation-and-web-rewrites
+258	754dca2a031394ceb0f34d73657c06e1f66a2589	2026-09-12T22:53:14+02:00	Vxtzq	Update index.html	26f096d229740d5e0211b3f88b01db05c16ee19b	M: docs/index.html	adaptive-accumulation-and-web-rewrites
+259	754e1ccac56f0dd5c5871a3c36b93ecd34dbe806	2026-09-12T23:04:36+02:00	Vxtzq	Update index.html	086fad5c36d7ed3a644d73602d888752ae941bec	M: docs/index.html	adaptive-accumulation-and-web-rewrites
+260	5d7011ecb67d96071224dfb4b2b8e2664cb571b7	2026-09-12T23:06:11+02:00	Vxtzq	Update index.html	f7bbe115951de4e913cd40928019e6152d0b72de	M: docs/index.html	adaptive-accumulation-and-web-rewrites
+261	58ff6b7b01f7c4d05d20da994d8ea535db61c2bd	2026-09-12T23:09:40+02:00	Vxtzq	Update client.py	31091983d7a96f2b6825bbf9d0f07f9cce47f939	M: client.py	adaptive-accumulation-and-web-rewrites
+262	cb1305c6a712bf5ef55cba7dca89091a92180fb6	2026-09-12T23:43:18+02:00	Vxtzq	Update client.py	f60cf65ae40a703cbd3b2d9bbeeb8bac160b2a02	M: client.py	adaptive-accumulation-and-web-rewrites
+263	3e7dfd1e8d78c268c336be54596233baab60bd00	2026-09-13T09:47:53+02:00	Vxtzq	Update client.py	60f089b3047ad40bac64bdb125d62c3c5a435a2f	M: client.py	adaptive-accumulation-and-web-rewrites
+264	6b62d45fdd6ffc34a5b41d04f6981e48440b7222	2026-09-13T09:48:40+02:00	Vxtzq	Update client.py	60f089b3047ad40bac64bdb125d62c3c5a435a2f	(no tree changes)	adaptive-accumulation-and-web-rewrites
+265	95a8560a41399f6e64555aaeb29afc9d58e337da	2026-09-18T22:57:15+02:00	Vxtzq	Delete res/logo-dark.png	60f7843582a2de9a767ea42f7095b17675fd8386	D: res/logo-dark.png	refreshed-assets-and-messaging
+266	1ef980d35fd058bae33c4ed8eddbb72f446133fe	2026-09-18T22:57:48+02:00	Vxtzq	Add files via upload	a812cf6752d64ab8003fbf8a457e04ab068f8468	A: res/logo-dark.png	refreshed-assets-and-messaging
+267	00c461ceab2a0c74a951aeead3d038cc64a57ccf	2026-09-18T22:57:56+02:00	Vxtzq	Add files via upload	a812cf6752d64ab8003fbf8a457e04ab068f8468	(no tree changes)	refreshed-assets-and-messaging
+268	f1c62a76883d5d76f1dabb067389538c34f616b2	2026-09-18T22:58:58+02:00	Vxtzq	Add files via upload	7e8d7f971eb33fb02d4fbb0670d5c3b48e867946	M: res/logo-light.png	refreshed-assets-and-messaging
+269	99890e02fb9411806e16a9362fa4c9298fa6de0f	2026-09-18T22:59:14+02:00	Vxtzq	Delete res/logo-light.png	57059e6d62b894aa21965023addcc2b8865977e0	D: res/logo-light.png	refreshed-assets-and-messaging
+270	adba94aca6c095fa02671bf03137464c018a4239	2026-09-18T22:59:26+02:00	Vxtzq	Add files via upload	7e8d7f971eb33fb02d4fbb0670d5c3b48e867946	A: res/logo-light.png	refreshed-assets-and-messaging
+271	e63220513698b574b8a7a5eea366c1cdfc7455b1	2026-09-18T23:00:07+02:00	Vxtzq	Update DATA.md	4a5b0b8ff8ce9f4ebe82e9a926ed4a4b460824dd	M: docs/DATA.md	refreshed-assets-and-messaging
+272	ae08b0ed2c3f6433340cfe36be8485afe41163ae	2026-09-18T23:04:43+02:00	Vxtzq	Update index.html	93d21b86ee03d1e7edaddc6ed9a522653478d224	M: docs/index.html	refreshed-assets-and-messaging
+273	0d5e0d88f3688cadef2e54bcf5e4eaaca06ed43f	2026-09-18T23:04:58+02:00	Vxtzq	Add files via upload	22a703d1cba81b4b7329507dbafe3a9358dc5ef2	A: docs/logo-dark.png; A: docs/logo-light.png	refreshed-assets-and-messaging
+274	d2e8c70fae74bb49e3be0c46d2092f3721e5cfec	2026-09-18T23:05:19+02:00	Vxtzq	Update README.md	6d9f4ae2d96958a31e9548f382b5cd1fdc36143e	M: README.md	refreshed-assets-and-messaging
+275	8393910dcb3012c6bbf18eae2c787735aa5980a0	2026-09-18T23:09:54+02:00	Vxtzq	Update README.md	c2de4cc9ea3d242cf14f98e6a8836c31fcc587ec	M: README.md	refreshed-assets-and-messaging
+276	9aa356f4f27bc9922d89acad6583e931130af027	2026-09-18T23:18:34+02:00	Vxtzq	Update index.html	ec0a431e9c889377dfe885fab7d9d13b764ba1e3	M: docs/index.html	refreshed-assets-and-messaging
+277	59774dd3a87570d29a6d76fe4f89bf55b5331ae6	2026-09-18T23:25:10+02:00	Vxtzq	Update index.html	c2de4cc9ea3d242cf14f98e6a8836c31fcc587ec	M: docs/index.html	refreshed-assets-and-messaging
+278	7e35a2a4305dc07ddcc163e191d6bf296d6380fd	2026-09-18T23:27:00+02:00	Vxtzq	Update index.html	9c9937e84c5f8ed7280aa2d85bc703db924b18fa	M: docs/index.html	refreshed-assets-and-messaging
+279	3caf1b65d8898a8c7ed0c1f7e4a2f5671f7f3eb8	2026-09-19T09:45:18+02:00	Vxtzq	Update index.html	18bc606c40cedbfe2a71897ce4bc8b1000fc2679	M: docs/index.html	refreshed-assets-and-messaging
+280	eea708d27491e9bb963029cad9cf31db292d220a	2026-09-19T09:46:55+02:00	Vxtzq	Update hero heading text in index.html	546fca64b6b9dd2eb9fdb854b7b2f7b0e7187f3a	M: docs/index.html	refreshed-assets-and-messaging
+281	ce4a8fbf47d10e7ea490849552ff3576f47ee632	2026-09-19T09:50:38+02:00	Vxtzq	Revise CrowdGPT description for clarity	aebbec3a35e1ec3d5c0435d15e4ee5e6d3dfdf0a	M: docs/index.html	refreshed-assets-and-messaging
+282	af24744f9fef6efbd0132914fefabf11959a322c	2026-09-19T09:57:29+02:00	Vxtzq	Update index.html	e124649723f209685ca82294946ab084973d92b4	M: docs/index.html	refreshed-assets-and-messaging
+283	bf1f800669a11015d8f4e5810734c3e7244c1c45	2026-09-20T15:13:29+02:00	Vxtzq	Update index.html	979a8bff37f99fd319c96c402dc8d78294138232	M: docs/index.html	desktop-client
+284	8ec5a84c5722deaf8aa4439171b31ba434e43032	2026-09-20T15:14:51+02:00	Vxtzq	Update README.md	69cde9ec5c43fd4e17750f1cdadfe61041de1987	M: README.md	desktop-client
+285	b723fcc671a8a26a4ab7a36423ee49d3e16d0195	2026-09-20T17:28:04+02:00	Vxtzq	Rename client.py to client_nogui.py	16cba9c9306f20486c771409b0f1643ea9b6a6f8	R100: client.py -> client_nogui.py	desktop-client
+286	9c5923e49e70c885a9d1660d1dc3dffeec48a9c7	2026-09-20T17:30:08+02:00	Vxtzq	Add files via upload	42ddbbf93fb92d243f4e5b9acdcb59fe515ac381	A: docs/logo-app.svg	desktop-client
+287	9cfcf2de9ac707dea577cb8c1e93f9fac59d3c0a	2026-09-20T17:31:07+02:00	Vxtzq	Add files via upload	b1be647d01ab10edca45c21b9eac2341ca15ef3e	A: client.py	desktop-client
+288	22644d25cffdfefca6164cc9bb54006a00ab249a	2026-09-20T17:32:38+02:00	Vxtzq	Update README.md	cf728072d5a4c0dd6de0d0eced94606218a61a39	M: README.md	desktop-client
+289	15eba4eb27d3bd7c64bee372f64197597fa41c5e	2026-09-20T17:33:17+02:00	Vxtzq	Update README.md	3b7741db08980669d0ccf55cbccfb3eef24065d2	M: README.md	desktop-client
+290	d0a57645895d37880e2ee68b4aad03d16d192cc9	2026-09-20T17:52:39+02:00	Vxtzq	Update README.md	3138ca73a19c5cdd430026f9ce56e68394c97a4a	M: README.md	desktop-client
+291	224e971eb7de68f3ddc86b8ff6f8c089b09f7645	2026-09-20T17:54:05+02:00	Vxtzq	Update index.html	d66173510d5340f2cb2690ec3f3a1a8fcf344b4d	M: docs/index.html	desktop-client
+292	a164ce295af7793d76c2246d3d36600e1a0ab946	2026-09-20T17:54:39+02:00	Vxtzq	Update index.html	7b54d93e851e837b440eeb6f1af7181df5ae513d	M: docs/index.html	desktop-client
+293	11edd5d4103e6b219bc69acfffa37dcdbb34c4ba	2026-09-20T21:11:07+02:00	Vxtzq	Update README.md	61abd3655ae7a58176086379cc57efce4b1aa7ab	M: README.md	architecture-license-and-positioning
+294	e8c49ffb2fd2e6243350d7ffdc22966ce7ab6f33	2026-09-20T21:13:05+02:00	Vxtzq	Update README to clarify CrowdGPT's purpose	7be33bbf1c75403cbbe82d3abeb14207e32382fb	M: README.md	architecture-license-and-positioning
+295	243491e791b294008ccc34926282718c3ab161f6	2026-09-20T21:19:22+02:00	Vxtzq	Update ARCHITECTURE.md	1aa610fadb195e9f4b4b18e40b6b1ef0ed5d5ac4	M: docs/ARCHITECTURE.md	architecture-license-and-positioning
+296	67b1295b8b0aec5e047e2a2e1521f49a715a5d95	2026-09-20T21:19:55+02:00	Vxtzq	Update ARCHITECTURE.md with server code note	ddd8ad570a847944e8f159bf84d406bd8c832b06	M: docs/ARCHITECTURE.md	architecture-license-and-positioning
+297	90ca657bc26321356d93f8403d803eb31e317a6d	2026-09-20T21:21:23+02:00	Vxtzq	Update ARCHITECTURE.md	24a94358528e42beae3c275e3cd29b988a8c2a21	M: docs/ARCHITECTURE.md	architecture-license-and-positioning
+298	80f0e111759cf7a05bf7aa77bff16d3dbb2fdeee	2026-09-20T21:40:06+02:00	Vxtzq	Change license from MIT to GPL	e0eb6a2b3ae6f75aee5e07163f3042524c644a1a	M: LICENSE	architecture-license-and-positioning
+299	89da6c81025aa1a4f1745e971c401b3b25cbeef2	2026-09-20T21:43:26+02:00	Vxtzq	Replace custom GPL with GNU GPL v3	2169fdfacea5c9da88477da0169bf101f54c97ac	M: LICENSE	architecture-license-and-positioning
+300	5b6645d290bc4a8ef121b31d591ebb8b8e3ff5d7	2026-09-26T19:16:13+02:00	Vxtzq	Update heading for AI training paradigm	a8159915c9abdf344ebbe72fb2aed695bcb0c191	M: docs/index.html	architecture-license-and-positioning
+301	8a03218af295d4090add912dcdfd95d0b1508f0e	2026-09-26T19:26:37+02:00	Vxtzq	Update text for clarity and accuracy in index.html	479aa5e3e3c0c561178c41671b758cba0a897caf	M: docs/index.html	architecture-license-and-positioning
