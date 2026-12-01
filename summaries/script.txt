@@ -1,0 +1,1283 @@
+CROWDGPT: PLEASE DO NOT TRUST THE COMMIT MESSAGE
+A narrated technical documentary, from the first commit to checkpoint #501
+
+FORMAT: One narrator; animated diagrams, source close-ups, and a few dry cuts.
+AUDIENCE: Comfortable with software; no machine-learning background assumed.
+RUNTIME: Approximately 47:22 at 140 spoken words/minute.
+SPOKEN COPY: 6,567 words; 28 seconds of explicit reading holds.
+PACE RANGE: About 44–51 minutes at 130–150 words/minute.
+
+PRODUCTION NOTES — NOT SPOKEN
+
+Only text under NARRATOR is spoken. Bracketed directions describe proposed
+visuals and sound, not existing footage. Scene timecodes are editorial estimates;
+graphics normally run under the narration. Explicit HOLDs add silent reading time.
+No advertisements or long filler montages are included in the runtime.
+
+The historical boundary is #501, 95a4db208389a24482bea71317f29c0eb38da9de,
+recorded October 20, 2026, 12:30:11 +02:00. Commit numbers follow the exact
+reversed-record order of ../log.txt. They include merges and empty commits.
+The modern notes checkout contains later application code. Do not use it as
+footage of an earlier implementation. Retrieve historical files by SHA.
+
+Use small source labels with commit number and short SHA. Keep three kinds of
+material distinct on screen: SOURCE CODE, CONTEMPORARY CLAIM, and ILLUSTRATION.
+Hypothetical token IDs, probabilities, updates, and memory diagrams must carry
+ILLUSTRATION. No drawn loss curve should look like a measured training result.
+Dates retain the recorded offsets; screen order follows the ledger, not a date sort.
+
+All dialogue is original narrator copy. No developer conversations, motives,
+production outages, or successful training runs have been invented. Source and
+reproduction notes for the editor follow the spoken ending.
+
+
+SCENE 01 | 00:00–01:34 | COLD OPEN: THE MISSING LINE
+
+[PICTURE: A source-code close-up. #488 / 5759c72. Reveal the real assignment
+ENGRAM_ACTIVE = False. Under it, the real comment explaining that the table
+is never read by forward_features. Keep the rest of the file out of focus.]
+
+NARRATOR:
+This project has spent part of its history building an extra memory system for
+a language model. Hundreds of millions of parameters. A separate optimizer.
+Special downloads. Special uploads. Several attempts to make its gradients work.
+
+And here, at commit four hundred and eighty-eight, that memory system is switched
+off. The comment gives a wonderfully specific reason: the model doesn't read it.
+
+Rewind thirty-five entries and we can see the forward-pass rewrite where the
+connection disappeared. The table stayed. The download stayed. The surrounding
+machinery kept making the feature look present.
+
+This is the kind of thing a finished codebase is very good at concealing.
+
+[PICTURE: Pull back to a timeline. Highlight #453 and #488. Then reveal the
+whole reviewed span, #1–#501, with the remaining #502–#1248 dimmed.]
+
+NARRATOR:
+We're going to rebuild the first five hundred and one commits of CrowdGPT,
+a project for training a language model using volunteered computers. We'll learn
+enough machine learning to understand what the code is trying to do, then follow
+the experiments, repairs, reversals, and occasionally very misleading filenames.
+
+The evidence is the repository and its historical summaries. When a website
+claims something, we'll call it a claim. When a diff shows something, we'll show
+the diff. And when the record doesn't tell us why somebody made a decision,
+we won't supply a dramatic conversation on their behalf.
+
+There is already plenty of drama in the code.
+
+[SOUND: Brief title sting. TITLE: CROWDGPT — PLEASE DO NOT TRUST THE COMMIT
+MESSAGE. HOLD: 4 seconds. Rewind timeline to August 18, 2026.]
+
+
+SCENE 02 | 01:34–06:25 | A LOGO, THEN AN ENTIRE TRAINING CLIENT
+
+[PICTURE: #1 / da9db6f. A nearly empty editor contains the actual one-line
+README: # CrowdGPT. Four commits appear as four file-tree snapshots.]
+
+NARRATOR:
+August eighteenth. First commit: a name. Then an image. Then two attempts to
+point the README at the image. For the first four snapshots, there is no app.
+
+The following morning, commit five adds a four-hundred-and-twenty-three-line
+Python training client. Almost the entire first implementation arrives at once.
+There isn't an earlier sequence of little commits showing how its neural network
+was assembled. The repository starts recording the code after that work.
+
+That matters when we tell this story. We can reconstruct what changed inside
+Git. We can't reconstruct an unrecorded development session before the upload.
+
+So let's open the client we actually have.
+
+[VISUAL 01: Animate the first client's implemented loop: GET /fl/task → weights
+and metadata → dataset byte range → local training → after-minus-before weights
+→ POST /fl/submit. Put a dashed boundary around the external coordinator.]
+
+NARRATOR:
+The worker asks a coordinator for a task and a set of model weights, downloads
+a piece of training data, trains locally, and sends back the change in the
+weights. Then it repeats. This basic shape survives a remarkable amount of
+later renovation.
+
+But we need to unpack what training means. Otherwise this whole episode is
+going to sound like an argument between file formats.
+
+A language model takes a sequence of tokens and predicts a distribution over
+the token that comes next. A token is an entry in a vocabulary. Depending on
+the tokenizer, it can represent a word, part of a word, punctuation, or other
+text. The training program works with integer IDs for those entries.
+
+[VISUAL 02: ILLUSTRATION. Use a tiny made-up vocabulary. Show “the cat sat” as
+three example IDs, then aligned input [the, cat] and target [cat, sat]. Reveal
+the model's probability bars for the target. Do not imply these are real
+CrowdGPT tokenizer IDs or measured predictions.]
+
+NARRATOR:
+Imagine a toy training example: “the cat sat.” Give the model “the,” and the
+next target is “cat.” Give it “the cat,” and the next target is “sat.” A longer
+sequence supplies many such prediction targets. The text provides its own
+labels; we don't need a person to annotate every next word.
+
+Inside the model are arrays of learned numbers called parameters, or weights.
+The program turns token IDs into vectors, transforms those vectors through
+layers, and produces scores for the possible next tokens. Those scores become
+probabilities.
+
+A vector is a list of numbers. A tensor is the general array structure holding
+these values: a batch of token sequences, a table of vectors, or a block of
+prediction scores. When we talk about the model's width, we mean how many
+values represent each position inside its layers. Batch size is how many
+sequences it processes together. Sequence length is how many positions each
+sequence contains. These dimensions will shortly become our memory problem.
+
+The loss measures how badly the prediction missed the target. For the
+cross-entropy used here, assigning a low probability to the observed next token
+incurs a larger penalty. Training tries to reduce that penalty across examples.
+
+That is different from running a trained model to generate text. Generation
+uses the current weights to make predictions. Training changes the weights.
+This repository begins with a training worker, not a chat interface.
+
+[VISUAL 03: ILLUSTRATION. A computation graph grows from weights through
+prediction to loss. On a second pass, arrows carry derivatives backward.
+Show a minimal update: weight_new = weight_old - learning_rate * gradient.
+Label this “simplified gradient descent”; actual client uses AdamW.]
+
+NARRATOR:
+To decide how to change the weights, we calculate gradients: derivatives of the
+loss with respect to those weights. They describe how a small change would
+locally affect the loss. PyTorch records the relevant operations, then works
+backward through them using the chain rule. That's backpropagation.
+
+An optimizer uses the gradients to update the parameters. The first client
+uses AdamW, which keeps running statistics of gradients to shape its updates.
+The learning rate controls the update scale. This is numerical optimization,
+performed repeatedly, on lots of little prediction problems.
+
+The network is a transformer. Attention lets a position combine information
+from other allowed positions in the sequence. A causal mask prevents it from
+looking ahead at the answer. Other layers transform each position's vector.
+Stack those operations, and you get the model's prediction machinery.
+
+The first version has eight layers, a width of seven hundred and sixty-eight,
+and a vocabulary of fifty thousand, two hundred and fifty-seven entries. It
+already includes grouped-query attention, rotary position information, and
+SwiGLU layers. You don't need their derivations yet. The point is that this
+first upload contains a substantial neural network, not an empty placeholder
+waiting for the difficult part.
+
+Its default server address, however, is localhost. And the server isn't in the
+commit. The first protocol we can inspect is one side of a conversation.
+
+
+SCENE 03 | 06:25–10:33 | THE PUBLIC FACE GETS AHEAD
+
+[PICTURE: Early README and installer excerpts. Highlight actual filename
+client.py, then the command python crowdgpt.py from #48 / c588840.]
+
+NARRATOR:
+The next stretch is mostly an effort to get other people into the project:
+banners, installation instructions, hardware lists, a data-contribution guide,
+and eventually a website.
+
+This work matters. A volunteer-computing project needs volunteers. But it also
+creates a second system that needs to stay synchronized: the account of what
+the software does.
+
+The shortcut installation guide launches crowdgpt dot py. The executable in
+the tree is client dot py. A contributor following the shortcut can therefore
+finish the installation steps and ask Python to open a file that isn't there.
+
+Requirements files arrive for CUDA, ROCm, DirectML, and CPU. Meanwhile, the
+actual early client exposes CPU and CUDA choices. A dependency file expresses
+an installation intention. It doesn't supply a missing execution path.
+
+[VISUAL 04: A compact evidence table. Rows: “launch command,” “hardware,”
+“aggregation.” Columns: “documentation at this snapshot” and “source present.”
+Keep the dates visible. For aggregation, show “external coordinator.”]
+
+NARRATOR:
+The language changes too. One description claims coordinate-wise median
+aggregation. Later copy describes cross-client verification. Those are different
+ways a coordinator might deal with unreliable submissions. Neither appears as
+server implementation in these early trees.
+
+Imagine three workers starting from the same model. Each trains locally and
+returns a delta, the final weights minus the starting weights. A coordinator
+could average those changes. It could weight them. It could reject suspicious
+ones. Those choices affect learning and trust. Our worker code tells us what
+it submits; it can't tell us which policy an absent server actually executes.
+
+Each early worker trains a copy of the model. We aren't splitting one forward
+pass across strangers' laptops. We do several local updates and communicate
+afterward. The returned delta contains their combined effect; it isn't simply
+one batch's gradient. That reduces the need to synchronize every batch, but
+makes the shared starting version important. A change measured from yesterday's
+weights isn't automatically the same proposal as a change from today's.
+
+That also clarifies the torrent imagery. Compute can come from many volunteers
+while task assignment and aggregation still depend on a central service.
+Distributed participants do not, by themselves, make the coordinator peer to
+peer.
+
+[PICTURE: #83 / 4b84e91 README diff. Enlarge the actual strings github.ai,
+raw.githubusercontent.ai, and superaiputer. Use restrained red highlights.]
+
+NARRATOR:
+There is also a very earthly editing problem. During a domain revision, “com”
+changes inside unrelated words and hostnames. GitHub links become github dot
+ai. “Supercomputer” becomes “superaiputer.” The pattern looks like a replacement
+that reached farther than intended. The diff establishes the damage; it doesn't
+record which editor command produced it.
+
+No need to invent a villain. A substring has already done enough.
+
+[VISUAL 05: The public counter's actual progression: remote status-image
+reference, service unverified → inline script and absent text file → checked-in badge
+message “1000” → checked-in badge message “0.” Beside it, #119 / d9ff433:
+API failure or empty result → 24 demo contributors.]
+
+NARRATOR:
+Then the site begins showing progress. Some numbers are static. One early
+leaderboard falls back to twenty-four invented contributors when the request
+fails or returns an empty result. An empty network response can turn into a
+populated demonstration.
+
+That behavior is later removed. Real request code and unavailable states take
+its place. The change is worth showing because an attractive screenshot alone
+can't distinguish the two implementations.
+
+At commit one hundred and one, apart from a fallback dataset URL change, the
+Python client is still the first upload. The public explanation has evolved
+through dozens of commits around an almost stationary worker.
+
+A top-level checkout would flatten all of that into a README and a website.
+The summaries let us see how long their promises and the code traveled at
+different speeds.
+
+[PICTURE: The website's “Read the paper” link, then #110 / 2ad6956's actual
+docs/ARCHITECTURE.md with whitespace visible. One newline. A plain cut; no
+fabricated browser error. Then three quick filename cards from #140–#142:
+LISCENCE → LICENCE → LICENSE. The MIT body is identical across the renames.]
+
+NARRATOR:
+The architecture file eventually appears. It contains a newline. “Read the
+paper” now has a destination, and the paper is a newline. The substantive
+architecture note won't arrive until commit two hundred and ninety-five.
+
+The license takes three filenames to settle: LISCENCE, LICENCE, LICENSE.
+Same license text, two spelling repairs. Git has faithfully preserved all
+three takes.
+
+
+SCENE 04 | 10:33–14:10 | A LARGER MODEL MEETS THE INTEGER LIMIT
+
+[PICTURE: #161 / 9cdbcf3. Animate the actual architecture changes: 8 → 24
+layers; width 768 → 1536. Display “502,018,560 parameters, calculated from
+source shapes; no training result implied.”]
+
+NARRATOR:
+At commit one hundred and sixty-one, the worker changes substantially. The
+model grows to twenty-four layers and a width of fifteen hundred and thirty-six.
+The declared architecture works out to just over five hundred and two million
+parameters. The public five-hundred-million label now has corresponding code.
+
+The client also gains a public coordinator default and optional authentication.
+It can try login, then registration, and attach a returned token to requests.
+That is a real client implementation of something previously described on the
+website. We still haven't acquired the server half.
+
+Hugging Face enters the weight-loading path next. Think of it here as a remote
+host for model and dataset files. The client can download weights there and
+cache them locally, avoiding some coordinator transfers. That route will later
+disappear, then return in a different form. Keep that in mind when a modern
+file makes it look inevitable.
+
+Now the vocabulary expands from about fifty thousand to about a hundred and
+fifty-two thousand entries. And that changes more than the tokenizer name.
+
+[VISUAL 06: An embedding matrix drawn to scale in one dimension: vocabulary
+rows × 1536 values per row. Highlight the additional 101,412 rows. Annotate
+101,412 × 1536 = 155,768,832 extra parameters. The tied output matrix shares
+these weights; do not count a second copy as additional parameters.]
+
+NARRATOR:
+A token embedding is a table: one learned vector per vocabulary entry. More
+entries mean more rows. Here the extra rows add roughly a hundred and
+fifty-six million parameters, even though the transformer still has twenty-four
+layers. The total becomes six hundred and fifty-seven million, seven hundred
+and eighty-seven thousand, three hundred and ninety-two.
+
+The input embedding and output projection share weights. That's weight tying.
+So we count that shared parameter array once, even though the model uses it
+in two roles.
+
+There is also a plain integer problem. An unsigned sixteen-bit number can
+represent values from zero through sixty-five thousand, five hundred and
+thirty-five. The new vocabulary needs larger token IDs. The dataset reader
+switches to thirty-two-bit integers.
+
+[VISUAL 07: Two parallel byte rulers. Top: token IDs, uint16 → uint32.
+Bottom: weight storage, BF16/FP16 remains 16 bits. Under the rulers, show the
+actual #173–#180 edit sequence, ending with dataset uint32 / weight buffer
+uint16. HOLD: 5 seconds.]
+
+NARRATOR:
+Token IDs are integers naming vocabulary entries. Model weights are numerical
+values used in computation. They don't need the same representation.
+
+But the first vocabulary-width edit also changes the buffers used to interpret
+sixteen-bit weights. Follow-up commits restore them, reverse the restoration,
+change both paths again, and finally separate the two cases.
+
+Raw buffer views have subtleties, so this sequence alone isn't a recorded
+training failure. What it clearly records is back-and-forth over two different
+meanings of sixteen bits. The final state makes the distinction explicit:
+thirty-two-bit dataset IDs, sixteen-bit BF16 or FP16 weight storage.
+
+BF16 is a floating-point format. It stores each value in two bytes rather than
+FP32's four, with different precision. It doesn't mean a token vocabulary has
+sixty-five thousand entries. The same bit count can describe completely
+different things.
+
+The README names a Qwen tokenizer in this transition. Reusing a tokenizer does
+not establish that the project has inherited that model's trained knowledge.
+The vocabulary mapping and the learned neural weights are separate artifacts.
+At this point, the repository doesn't add the tokenizer files themselves.
+
+That distinction will matter again when the GUI starts trying to decode
+predictions with candidate tokenizers. Matching vocabulary lengths is easier
+than proving the mappings agree.
+
+
+SCENE 05 | 14:10–18:00 | THE DATA MOVES; THE MEMORY BILL ARRIVES
+
+[VISUAL 08: A horizontal dataset strip. Show the first client's fixed initial
+1 MiB request. Then #166's advancing ranges; #189's local chunk directory;
+#207's restored remote ranges; #208's prefetched slices inside chunk files.
+Use arrows for traversal, not a chart suggesting measured throughput.]
+
+NARRATOR:
+The model needs examples, and the early data path has a limitation that's easy
+to miss in an architecture diagram. Its shard class accepts offsets. The
+contribution function nevertheless constructs it with offset zero and a fixed
+one-mebibyte request. It samples inside that initial region.
+
+A class can be configurable while its caller never uses the configuration.
+
+Commit one hundred and sixty-six makes the reader honor assignment fields and
+advance through byte ranges. Later the project switches to local chunk files,
+then restores automatic remote acquisition. By commit two hundred and eight,
+it reads slices inside remote chunk files and prefetches the next slice on a
+background thread.
+
+That is a meaningful progression in what a fresh contributor must provide.
+During the local-only phase, the client expects files that aren't committed
+in the repository. Later, it can acquire its own training bytes again.
+
+We haven't inspected those remote datasets, so a new filename doesn't prove
+quality, tokenization correctness, or how much distinct text was trained on.
+The history establishes the reader's behavior. Dataset production remains
+outside this tree.
+
+[VISUAL 09: Backend timeline. Early source: CPU/CUDA. #209 / b065b8e adds
+explicit detection for ROCm, MPS, XPU, DirectML. Below, separate stages:
+package installed → device detected → operation supported → full round works.
+Only label the first stages that the historical source can establish.]
+
+NARRATOR:
+The hardware story finally catches up with some of the early packaging.
+Commit two hundred and nine adds detection paths for AMD ROCm, Apple MPS,
+Intel XPU, and DirectML, alongside CUDA and CPU.
+
+A backend is the software route PyTorch uses to execute operations on a device.
+Finding a device is a useful first step. Training successfully also requires
+the needed operations, data types, gradients, and memory behavior to work.
+Later commits will discover just how many conditions hide inside “supported.”
+
+GPUs can execute large amounts of array arithmetic in parallel, which makes
+them useful for these layers. But their local memory is limited, and moving
+values between CPU memory and accelerator memory has a cost. More machines
+joining the project doesn't enlarge the memory of the one currently trying
+to run a full local copy.
+
+Then context length grows. A sixty-four-token sequence becomes a default of
+two thousand and forty-eight. That's thirty-two times as many positions.
+For an implementation that materializes a full attention-score matrix, the
+position-by-position area grows by a factor of a thousand and twenty-four.
+That is a shape calculation, not a measured slowdown.
+
+[VISUAL 10: A small 64 × 64 attention square inside a 2048 × 2048 square.
+Cut to a memory diagram separating weights, gradients, AdamW state,
+activations, vocabulary scores, and transfer buffers. No fabricated totals.]
+
+NARRATOR:
+The model file is only part of the memory bill. Training also needs gradients,
+optimizer state, and intermediate values. AdamW keeps two running statistics
+per parameter. Depending on the precision and implementation, those arrays
+can occupy a substantial amount of memory beside the weights.
+
+Activations are intermediate results from the forward computation. Some must
+be available for backward. And the final prediction scores have a vocabulary
+axis, so a large vocabulary makes that part expensive too.
+
+The response is a series of memory changes: smaller attention chunks, smaller
+loss chunks, optional eight-bit optimizer state, and activation checkpointing.
+Checkpointing here means recomputing selected intermediate results during
+backward instead of retaining all of them. It spends more computation to save
+memory. It is different from saving a model checkpoint file to resume later.
+
+These techniques are plausible tools. The summaries refuse to turn comments
+about gigabytes saved into benchmark results. They also notice when chunking
+still retains intermediates until backward. A loop over smaller pieces doesn't
+by itself establish a smaller peak allocation.
+
+
+SCENE 06 | 18:00–20:40 | THE FOUR-MINUTE SPARSE EXPERIMENT
+
+[PICTURE: Two real author timestamps. #221 / bec13d7, 00:10:08 +02:00.
+#222 / 5cccbd2, 00:14:12 +02:00. Date: August 27, 2026.]
+
+NARRATOR:
+Now we reach an experiment that survives in Git for four minutes and four
+seconds of recorded author time.
+
+Each volunteer has trained a model locally. It needs to return a delta. If
+that delta contains a value for every one of roughly six hundred and
+fifty-eight million parameters, the raw FP32 values alone occupy about two
+point six three gigabytes.
+
+That's before headers and compression, and it doesn't tell us the final
+network transfer size. It does tell us why the upload has become a problem
+worth changing.
+
+[VISUAL 11: ILLUSTRATION. A delta vector as bars around zero. Retain its
+largest-magnitude coordinates; show each retained item needs both an index
+and a value. Beside it, display the actual constants ENERGY_TARGET = 0.9999
+and MAX_KEEP_FRACTION = 0.25 from #221.]
+
+NARRATOR:
+One approach is sparsification. Send only selected changes, together with their
+positions in the full vector. The server would reconstruct a mostly zero delta
+from those indices and values.
+
+Commit two hundred and twenty-one tries to retain ninety-nine point nine nine
+percent of the delta's squared magnitude. You can think of that quantity as
+how much of the update's numerical size the retained coordinates account for.
+It is not a percentage of intelligence preserved.
+
+There is a catch visible in the same code: a hard cap permits at most a quarter
+of the coordinates. If preserving the target amount requires more than that,
+the cap wins. The headline target is conditional on the distribution of the
+actual delta. It isn't an unconditional error guarantee.
+
+For a toy vector whose coordinates have equal nonzero magnitude, keeping a quarter
+of the entries keeps a quarter of its squared magnitude. No threshold search
+can make those two constraints agree. That example doesn't say real updates
+are uniform. It tells us exactly what the code cannot promise for every input.
+
+[PICTURE: The following diff removes the sparse machinery. Animate the
+replacement: all coordinates retained, FP32 → BF16. Raw value bytes:
+2,631,149,568 → 1,315,574,784. Label “before gzip; not measured traffic.”]
+
+NARRATOR:
+The very next commit removes sparsification. It keeps the whole dense delta,
+but sends values in BF16. Half the raw bytes per coordinate, with rounding,
+and no coordinate-index array. Upload retries remain.
+
+We don't have a committed experiment report explaining that choice. We can't
+say a benchmark rejected sparsity, or that the coordinator couldn't decode it.
+We can say the implementation was introduced and immediately replaced.
+
+A current checkout showing dense BF16 would give us the final policy. These
+summaries give us the alternative that was actually tried, its conflicting
+constraints, and the narrow interval in which it existed.
+
+That's already a more useful engineering history than “upload optimized.”
+
+
+SCENE 07 | 20:40–24:11 | ENGRAM: PRESENT, CONNECTED, LEARNING
+
+[VISUAL 12: Engram mechanism, introduced #226 / 508251e and repaired forward
+path #230 / 6bb4f0a. Draw the base transformer beside the intended CPU table;
+label CPU residence as an evolving implementation, not established at #226.
+An adjacent token pair passes through the actual hash structure:
+(previous_id * 1000003 + current_id) % bucket_count. Highlight one row;
+add its vector to the token embedding. Label as a mechanism diagram.]
+
+NARRATOR:
+Engram arrives next. In this implementation, it's a learned lookup table
+indexed by a hash of adjacent token IDs. The intended forward path adds the
+selected vector to the token embedding before the transformer processes it.
+
+This is not a database of conversations. It isn't searching documents. It is
+another set of trainable numbers, organized so a batch touches selected rows.
+Different token pairs can collide in the same hash bucket.
+
+The attraction is a large table whose active rows can be handled separately
+from the dense base model. The initial addition is roughly three hundred and
+fifty million parameters. Later the dimensions settle at two hundred and
+twenty-seven thousand, eight hundred and sixty-five rows, each fifteen hundred
+and thirty-six values wide.
+
+Added to the base model, that produces just over a billion declared parameters.
+But the architecture is a roughly six-hundred-and-fifty-eight-million-parameter
+transformer plus a large lookup table. The rounded “one billion” announcement
+doesn't mean every part became a billion-parameter dense transformer.
+
+[VISUAL 13: Three checks beside the table: allocated? used in executed
+forward? connected to loss gradients? At #226 tick only the first for the
+custom training path. Show SotaGPT.forward beside the separate forward_pass
+that training actually calls.]
+
+NARRATOR:
+The first problem is wonderfully specific. The model's regular forward method
+adds Engram. The custom training forward does not call that method and omits
+the addition. Its comment says fusion happens elsewhere. That elsewhere isn't
+on the executed path.
+
+Commit two hundred and thirty inserts the missing call into the training path.
+Now the table can influence the prediction.
+
+But there's another distinction. Influencing a prediction is not sufficient
+for learning. The loss must have a differentiable connection back to the
+parameters we intend to update.
+
+The attempt to keep the table on CPU and transfer only needed rows reads
+through weight dot data, and on the CUDA path detaches the result. That cuts
+the connection needed to deliver gradients to the table.
+
+[VISUAL 14: ILLUSTRATION. Keep the forward arrow from table to prediction
+visible while breaking the backward arrow to the table. Then show #236 /
+41476ae replacing the raw detached lookup with self.table(unique_cpu).
+Restore the backward arrow. HOLD: 5 seconds.]
+
+NARRATOR:
+Other model parameters can still learn around a fixed contribution. You can
+have a changing loss and a busy GPU without this particular table learning.
+That's why “the program is training” is too broad a test for a new trainable
+component.
+
+Commit two hundred and thirty-six uses the embedding operation itself so the
+lookup participates in autograd. It adds logging for the maximum change in
+table weights. That's evidence of a repair and an attempt to observe learning,
+not a recorded learning-quality result.
+
+The sparse-gradient setting means the table's gradient can represent accessed
+rows rather than a dense entry for every row. It doesn't mean the entire
+weight table vanishes from memory, or that every optimizer cost is sparse.
+
+There's also global state to reconcile. Initially the new table is randomly
+initialized locally. Commit two hundred and forty actually loads the global
+Engram section from downloaded weights. Without following that sequence, a
+reader could easily assume shared initialization was there from the start.
+
+This is the first full Engram story: allocate the feature, route predictions
+through it, repair the gradient path, and load the shared weights. Remember
+those separate conditions. Later, one of them disappears again.
+
+
+SCENE 08 | 24:11–27:14 | EVERYONE MUST FINISH BEFORE THE ROUND ENDS
+
+[VISUAL 15: #238 / 1051a47. Replace an endless train/upload loop with a round
+state machine: wait → download → calibrate → train → upload → aggregation.
+Show heartbeat checks cutting across phases. The coordinator remains external.]
+
+NARRATOR:
+The project now has another coordination problem. Volunteers don't all run at
+the same speed. They have different GPUs, different memory, different internet
+connections, and different amounts of time before somebody closes the laptop.
+
+Commit two hundred and thirty-eight reorganizes contributions into timed
+rounds. The client waits for a round, gets fresh weights, measures its own
+training speed, and estimates what further work fits before the deadline.
+
+Calibration is a short trial of the training computation. The early round
+implementation uses fifteen training steps. It applies a safety factor to the
+measured throughput and reserves time for uploading. Those are policy choices
+in the source, not observed guarantees about every volunteer's machine.
+
+Heartbeats poll the coordinator for round state. Later edits begin heartbeats
+before weight download, shorten polling intervals, and check whether the round
+ended while weights were arriving or calibration was running.
+
+The happy path has become a state machine. A model can be mathematically
+correct and still contribute nothing if it finishes at the wrong time.
+
+[VISUAL 16: ILLUSTRATION. A hypothetical 10 megabit/second upstream link
+transfers 1,315,574,784 raw bytes in about 17.5 minutes at ideal constant
+rate. Explicitly exclude gzip, retries, protocol overhead, and real network
+measurements. Animate upload reserve changing 12 → 25 minutes.]
+
+NARRATOR:
+The upload reserve eventually grows from twelve minutes to twenty-five.
+To understand the scale, imagine sending the dense BF16 base delta over an
+ideal ten-megabit upstream link. The raw values alone take roughly seventeen
+and a half minutes. Compression might help; interruptions might hurt. That's
+an illustration, but it makes an apparently enormous reserve understandable.
+
+There's no point spending the entire round training and discovering that the
+result needed the last quarter-hour to travel.
+
+Then the meaning of a training step becomes complicated. A micro-batch is the
+small batch that fits through the model at once. Gradient accumulation runs
+several micro-batches before updating the dense model's weights.
+
+For example, sixty-four micro-batches of two thousand and forty-eight tokens
+each add up to a hundred and thirty-one thousand, seventy-two tokens. With
+appropriate scaling, their gradients can be combined for one optimizer update.
+It's a way to separate the immediate batch size from the intended update size.
+
+[VISUAL 17: A timeline of micro-batches grouped into optimizer updates.
+Actual policy sequence: #253 target 262,144 tokens; #257 Engram steps per
+micro-batch; #262 accumulation removed; #263 restored, default 131,072.]
+
+NARRATOR:
+The first accumulation version targets twice that token count. Follow-ups
+change the sparse table's update cadence, remove accumulation entirely, then
+restore it with a smaller adaptive default and more checkpointing.
+
+Comments attribute part of the churn to sparse-gradient memory growth. We
+haven't been given a crash trace that measures it. What we can see is the
+policy changing: the dense model accumulates while Engram updates each
+micro-batch, and interrupted partial windows receive different treatment
+across versions.
+
+The phrase “one local step” can now refer to very different amounts of work.
+That will become a protocol problem as soon as the project has two clients.
+
+
+SCENE 09 | 27:14–30:00 | TWO CLIENTS, ONE FIELD NAME
+
+[PICTURE: #285 / b723fcc renames client.py to client_nogui.py. Show identical
+blob IDs. #287 / 9cfcf2d adds a new 1,582-line client.py beside it.]
+
+NARRATOR:
+September twentieth. The old client moves to client underscore nogui. Git
+confirms the contents are unchanged. Then a new client dot py arrives with
+fifteen hundred and eighty-two lines.
+
+This one has a desktop window: login, anonymous entry, backend selection,
+Start and Stop, loss and throughput displays, round progress, and five interface
+languages. Python hosts embedded HTML and JavaScript through pywebview and
+sends events from background work to the page.
+
+It's a major change in what a volunteer can see and control. It also creates
+a second implementation of the training client. The GUI doesn't simply import
+the old CLI's training engine. It repeats much of it.
+
+[VISUAL 18: A forked implementation diagram. Left, preserved CLI; right, new
+GUI. Beneath localSteps show CLI = optimizer updates; GUI = micro-steps.
+Animate the same JSON field leaving both clients.]
+
+NARRATOR:
+The CLI counts dense optimizer updates. The GUI counts micro-steps and puts
+that counter into the same localSteps field. Under accumulation, one optimizer
+update can contain many micro-steps. Equal field names no longer establish
+equal units.
+
+We don't have the coordinator implementation to tell us exactly how it uses
+that field. So we can't announce a particular aggregation failure. We can
+identify the compatibility question, and we can explain why it matters.
+
+Duplication creates other differences too. The original GUI builds downloads
+and compressed submissions in memory. Its upload path doesn't initially share
+the CLI's retry configuration. It imports webview unconditionally before the
+requirements lists have acquired the dependency.
+
+Later dependency edits mostly catch up. The DirectML file receives pywebvuew,
+with the letters in the wrong order. That typo remains at our checkpoint.
+A packaging detail can prevent a user from reaching any of the neural-network
+code we've spent the last half-hour explaining.
+
+[VISUAL 19: Training-preview storyboard. A short context, observed next token,
+and five candidate predictions. Caption: “examples from training batches;
+not held-out evaluation; not a chat demo.”]
+
+NARRATOR:
+The GUI also gets readable prediction previews. At first they show token IDs;
+then the code tries loading a tokenizer to decode them.
+
+For a volunteer, this is useful. A loss value is abstract; seeing the model's
+candidates makes the computation tangible. But the examples come from training
+batches. They aren't an independent evaluation set, and selecting five candidate
+tokens is not evidence that a useful chatbot has emerged.
+
+The distinction is practical. Training loss tells us about the objective on
+the examples being trained. To judge generalization, we need appropriate
+held-out examples and a defined evaluation procedure. A pleasing prediction
+row can't supply either by itself.
+
+The GUI is making the work legible. It has also doubled the places where the
+meaning of the work can drift.
+
+
+SCENE 10 | 30:00–32:44 | “STREAMING” HAS SEVERAL DIFFERENT MEANINGS
+
+[VISUAL 20: #365 / e63f9d9. Separate the control path from the file path:
+coordinator metadata → revision and URLs; Hugging Face → cached safetensors.
+Show .part → atomic replacement. Keep the external service boundary visible.]
+
+NARRATOR:
+By early October, weight acquisition is being rebuilt again. The GUI can ask
+the coordinator for metadata without the full weight payload, then download
+separate base-model and Engram files from Hugging Face.
+
+Files go through partial downloads into revision-keyed caches. The client
+checks available lengths and expected element counts. A fallback can still
+use the coordinator's binary stream.
+
+This is a real implementation of a direct-weight route. It is also different
+from the earlier Hugging Face bootstrap that the timed-round rewrite removed.
+History lets us distinguish a returning idea from one continuous feature.
+
+A revision-keyed cache also needs a precise interpretation. At this stage,
+size checks don't prove content identity, and a moving reference such as main
+doesn't by itself pin the global training step. Those limitations belong next
+to the caching claim, not buried under a general label like “validated.”
+
+[VISUAL 21: Three different pipelines. A: build entire gzip in RAM, then send
+network chunks. B: write gzip to a temporary file, then read bounded pieces.
+C: download chunks into a list, join in RAM. Shade the live full-payload
+allocation in each.]
+
+NARRATOR:
+Uploads gain initialization, chunk, and finalization endpoints. There are hashes,
+retries, and smaller chunk sizes after a request-too-large response. All useful
+transport machinery.
+
+But network chunking does not prove bounded client memory. The GUI still keeps
+the full compressed payload in RAM. Sending it in slices changes the requests,
+not the lifetime of the original allocation.
+
+The CLI's later implementation goes further. It writes gzip payloads to disk,
+hashes the file, and reads bounded pieces for submission. It computes deltas
+parameter by parameter and releases model references before upload. Small
+direct submissions can still read their complete compressed file into memory.
+
+Similarly, streaming an HTTP download into a list and joining it at the end
+can still require the full download in memory. “Streaming” needs an object:
+streaming across the network, to disk, through computation, or into a growing
+in-memory buffer.
+
+These distinctions explain why superficially similar implementations behave
+differently under memory pressure.
+
+[PICTURE: #372 / 4455a14, source tail ending inside an f-string. Then #373 /
+0527904 restores the tail. Show “syntax failure” → “syntax repaired”; no
+simulated runtime success message.]
+
+NARRATOR:
+Self-updating clients arrive too. They fetch newer source, check syntax and a
+version declaration, write a backup, and replace the running file. That is a
+source-update mechanism, not a signed package distribution system.
+
+The first GUI updater commit is itself truncated inside a string and cannot
+parse. The following commit repairs it about a minute later.
+
+A feature summary might reasonably group the two. A reconstruction needs both:
+what the upload intended to introduce, and what the next diff had to restore
+before the file was executable again.
+
+
+SCENE 11 | 32:44–35:43 | THE INSTALLER BECOMES PART OF THE MODEL
+
+[PICTURE: #368 / 8ef5af3. Display its real subject: Update print statement from
+'Hello' to 'Goodbye'. Then reveal the actual install.bat diff statistics:
+203 insertions, 73 deletions.]
+
+NARRATOR:
+Here is a commit called “Update print statement from Hello to Goodbye.” It
+changes the Windows installer by two hundred and three insertions and
+seventy-three deletions. Source copying, environments, command launchers,
+shortcuts, PATH changes, uninstall integration.
+
+Please do not use the subject line as the plot synopsis.
+
+The project is moving from a clone-and-run script toward an installed desktop
+application. Unix gets per-user locations, a command, desktop integration, and
+a macOS app bundle. Windows gets Start Menu and application-removal entries.
+A volunteer should be able to find and launch the thing after the terminal
+window closes.
+
+[VISUAL 22: An environment directory moves from a build path to an installed
+path. Highlight an example absolute path embedded in a launcher. Then show
+#398 / 8640bc5 and #400 / 89554f6 creating the environment at its final path.]
+
+NARRATOR:
+The first approach builds a Python environment, moves it, and rewrites some
+path references. Later commits create the environment directly at its final
+location. That's a consequential correction for software whose launchers and
+installed tools may remember paths.
+
+But the new ordering exposes another interaction. In the Unix no-rsync
+fallback, source copying deletes destination entries other than Git metadata.
+After the environment starts living at its final destination, that deletion
+can include the environment the installer has just created.
+
+The normal rsync path excludes it. The fallback doesn't yet preserve it.
+Commit four hundred and ninety-four finally does.
+
+That is the sort of bug a final file cannot explain. The dangerous combination
+comes from two individually understandable operations: install the environment
+in place, and clean the destination before copying source.
+
+[VISUAL 23: Windows AMD branch timeline. Initial amd-rocm experiment → wheel,
+Python, HIP, and quoting revisions → #430 / 115f64d removes the path and uses
+DirectML. Later, a separate experimental ROCm contribution appears. No claim
+of vendor support or successful installation.]
+
+NARRATOR:
+Windows AMD support takes a longer route. One installer experiment adds an
+AMD ROCm path, GPU-name heuristics, wheel choices, HIP detection, overrides,
+and matrix-operation checks. Follow-ups change Python versions and quoting,
+restore earlier structures, and revise fallback behavior.
+
+Then commit four hundred and thirty removes that entire path. AMD on Windows
+uses DirectML. A different experimental ROCm path returns later through a
+contribution. These are two attempts with a break between them, not one smooth
+compatibility rollout.
+
+Hardware support is becoming several coupled decisions: which device was
+found, which Python version exists, which wheel can install, which backend
+operations work, and whether the fallback leaves a usable environment.
+
+The exact external wheel and driver combinations weren't tested in the history
+review. We can follow the implementation without turning its support text
+into a verified compatibility matrix.
+
+Near our checkpoint, an AMD detection helper is finally committed. The
+installer expects it beside the downloaded batch file. The promoted one-line
+command downloads only the batch file.
+
+Adding a file to a repository and delivering it through the advertised install
+path are separate jobs. That missing second job is still open when this
+episode ends.
+
+
+SCENE 12 | 35:43–39:39 | REWRITES, RESTORATIONS, AND A MEMORY TABLE LEFT BEHIND
+
+[VISUAL 24: An availability timeline for GUI features: HF acquisition, chunked
+submission, updater, MOTD. #428 has them; #429 / 38c5be2 removes them; #432 /
+a55f7da attempts replacement; #433 / d21a0c2 restores #428's exact client blob.
+Use file identity labels, not speculative developer reactions.]
+
+NARRATOR:
+The GUI now takes a particularly revealing turn. Commit four hundred and
+twenty-nine removes source for several established features: direct
+Hugging Face acquisition, chunked submission, self-update, and the message of
+the day. It returns to coordinator downloads and single-request uploads.
+
+A following rewrite attempts new acquisition and disk-backed upload machinery.
+But the file stops before its HTML, API class, and startup block. It parses as
+Python. It doesn't contain the entry point needed to launch that GUI.
+
+Then another generic Hello-to-Goodbye commit restores the exact client file
+from before these rewrites. Exact blob identity, not merely similar code.
+
+There are real regressions in this sequence. There are also repairs that recover
+an earlier implementation wholesale. Calling all of it “the next version”
+would miss the shape of the work.
+
+[VISUAL 25: Four rungs of verification: parses → definitions available →
+application starts → complete training round succeeds. Place #432 at parses
+but no startup; #440 at parses but missing HTML; #473 at parses but missing
+placement planner. Do not tick runtime rungs.]
+
+NARRATOR:
+Another snapshot keeps startup code but removes the HTML value it references.
+It also passes a syntax check. Much later, a model rewrite calls a placement
+planner that isn't defined in that file. Again, syntactically legal Python.
+
+A syntax check asks whether the program can be parsed. It doesn't prove that
+names exist when execution reaches them, that a window opens, or that a
+training round completes. The summaries preserve these distinct failure modes
+instead of treating every green syntax result as “works.”
+
+Now memory pressure starts changing the model's execution architecture.
+
+[VISUAL 26: #453 / f34cfea. Draw transformer blocks split between accelerator
+and CPU. Follow one activation through their devices. Then show #466 /
+fad46f1: some master weights remain on CPU while differentiable copies perform
+computation on the accelerator. Animate transfers separately from execution.]
+
+NARRATOR:
+Initially, the placement planner assigns leading transformer blocks to the
+accelerator and leaves others on CPU. Forward computation follows those device
+placements. Some accelerator errors trigger a CPU fallback and rebuilt
+optimizers.
+
+A later implementation stores master weights for nonresident blocks on CPU,
+but uses differentiable copies for accelerator computation. Checkpointing and
+functional calls help make that possible. Keeping weights somewhere and
+executing their operation somewhere are now separate decisions.
+
+The benefit sought is fitting work onto smaller accelerators. The cost can
+include transfers, recomputation, and more complicated optimizer handling.
+We haven't measured the trade-off here.
+
+The fallback machinery also grows: move the output head, reduce resident
+blocks, shrink loss chunks, eventually fall back to CPU. Comments promise
+absolute memory safety. Yet a model-construction retry can still clamp the
+batch at one and retry without a terminating improvement. Recovery needs a
+stopping condition as well as a smaller number.
+
+[PICTURE: Return to #453. Show the removed Engram addition in the old _fwl,
+then the new forward_features body with no Engram call. Keep the still-present
+table allocation and download path visible in a second pane.]
+
+NARRATOR:
+And this is where our opening problem enters.
+
+The new forward_features method starts from the token embedding and goes
+through the blocks. The previous training helper added Engram's vector. The
+new path doesn't.
+
+The large table still exists. So do the download, loading, optimizer, and delta
+machinery. A reader checking for an Engram class will find one. A reader
+checking the actual prediction path finds the missing connection.
+
+Unlike the earlier detached lookup, this table isn't even contributing its
+fixed values to predictions through that path. Its expensive surroundings
+have outlived its mathematical role.
+
+At commit four hundred and eighty-eight, the code explicitly sets Engram
+inactive, keeps a one-row placeholder, and skips its special acquisition and
+delta work. It doesn't restore the feature. It stops paying several costs for
+a feature already absent from the forward computation.
+
+The older inline-download length check still expects the combined payload,
+so even that cleanup isn't complete. Removing a component means following
+its contracts all the way through transport as well as the model.
+
+[HOLD: 5 seconds. Leave the executed path and inactive table visible.]
+
+
+SCENE 13 | 39:39–41:48 | THE BRANCH THAT WASN'T A ROLLBACK
+
+[VISUAL 27: Actual parent graph. #468 is the shared base. Branch A: #469 /
+10c034e client changes. Branch B: #470 / 0d37cd4 installer changes. #471 merges
+A; #472 merges B. Draw actual parent edges, not a single ordinal chain.]
+
+NARRATOR:
+Before we reach the last scene, there's a trap in our own method. Following
+checkouts in order can suggest a reversal that no commit actually made.
+
+The review order visits commit four hundred and sixty-nine, then four hundred
+and seventy. They are sibling contributions from the same base. The first
+changes the client. The second changes the installer.
+
+If we compare the second checkout only with the first, it looks as though
+client changes disappeared. But that isn't the change the installer commit
+made. It never had the sibling branch's client changes in its parent.
+
+The following merges bring them together. One merge has the same complete
+tree as the client contribution. The next combines that client with the
+independent installer change.
+
+Commit order is how we encounter the evidence. Parent relationships establish
+what each commit actually changed.
+
+[PICTURE: Two comparisons for #472 / 80267da. Relative to first parent:
+install.bat changes. Relative to second parent: client.py changes.]
+
+NARRATOR:
+This is why the summaries compare actual parents and inspect both sides of
+merges. Otherwise we'd add an exciting rollback to the story that never
+happened on that branch.
+
+The ROCm client contribution does replace some newer streamed-computation
+machinery with an earlier placement implementation. That's visible in its own
+parent diff, so that removal belongs in the story. It doesn't require us to
+misread the sibling installer commit.
+
+Integration then restores streaming while retaining ROCm controls. It also
+introduces the missing planner name we saw earlier. Commit four hundred and
+eighty-eight supplies that planner, adds a saved VRAM budget selector, and
+performs the Engram cleanup.
+
+History has two kinds of apparent reversal here: a real code replacement and
+a misleading comparison between branches. Getting that distinction right
+changes our explanation of the project.
+
+It also changes the tone. The record supports criticism of concrete broken
+paths. It doesn't support a story in which every movement between snapshots
+was somebody undoing somebody else's work.
+
+
+SCENE 14 | 41:48–47:22 | ONE CLIENT, ONE LAST CONTRADICTION
+
+[PICTURE: #495 / 7b5f23b. Highlight optional webview import and --headless.
+Then #497 / bdfd829 deletes client_nogui.py: 2,526 lines removed.]
+
+NARRATOR:
+October twentieth. The two-client era begins to close. The main client gains
+headless mode, so it can run without a desktop window. It shares backend
+setup and the training loop with the GUI. The webview import becomes optional.
+Then the separate command-line client is deleted.
+
+That's a coherent response to a problem we've watched develop. Two engines
+had different update histories, transport behavior, controls, and meanings
+for localSteps. Sharing the engine reduces one major source of future drift.
+It doesn't automatically preserve every old CLI switch, and the new parser
+doesn't reimplement them all.
+
+The rollout also corrects password and token environment variables whose
+prefix had been misspelled. Small details, high consequences for a person
+trying the documented interface.
+
+[VISUAL 28: Two actual excerpts from #501 / 95a4db2. Left: docstring says
+Ctrl+C / SIGTERM upload the partial delta. Right: stop-event branch logs
+“Stopped by user. Skipping upload.” and returns. Trace the signal handler
+setting the shared stop event. HOLD: 5 seconds.]
+
+NARRATOR:
+But the new headless description promises that Control-C or termination will
+finish the current micro-step and upload a partial delta. The signal handler
+sets the stop event. In the shared loop, a stop during calibration returns;
+a stop after training reaches a branch that explicitly skips upload.
+
+The wrapper has inherited the shared engine's behavior, while its introduction
+promises something else. Consolidation removes duplicated code. It doesn't
+make every description of the shared code true.
+
+The GUI doesn't honor every new option in every phase either. For example,
+its between-round update check remains unconditional even when the startup
+option asks for no updates. Sharing a training loop still leaves control paths
+to reconcile.
+
+The final reviewed commit copies a revised Windows install command into the
+website. It's a useful reminder of where this project lives: neural-network
+math at one end, a shell command that a stranger copies at the other. The AMD
+helper still isn't included by that one-file download route.
+
+[VISUAL 29: Freeze the timeline at #501 / 95a4db2. Date: October 20, 2026,
+12:30:11 +02:00. Show reviewed 501 / total 1248; remaining 747. The next commit,
+#502 / f648882, stays closed.]
+
+NARRATOR:
+And that is our checkpoint. Five hundred and one reviewed entries. Seven
+hundred and forty-seven remain. This is where the reconstruction stops, not
+where the project's development ends.
+
+What did the summaries teach us that reading the top-level code wouldn't?
+
+A current file can show a dense upload. The history shows the four-minute
+sparse alternative and the constraint it couldn't universally satisfy. A class
+can show that a memory table exists. The history shows it missing from one
+training path, losing its gradient connection in another attempt, and later
+surviving after its forward contribution disappeared.
+
+A single client can look like the original design. The history shows a CLI
+preserved unchanged, a separate GUI implementation, incompatible counter units,
+and the eventual decision to share an engine. An installer can contain a
+careful final-path copy rule. The history explains the earlier interaction
+that could delete the environment it was meant to preserve.
+
+We also learned what not to infer. Matching blobs reveal restorations and
+moves rather than independent rewrites. Parent graphs prevent us from inventing
+rollbacks. A static counter doesn't establish network activity. A README's
+safety claim doesn't expose the coordinator's validation code.
+
+The architecture document eventually acknowledged that the server source was
+closed. Later that sentence was removed. No coordinator source arrived in the
+reviewed history with its removal. The text changed; the inspectable system
+didn't acquire that missing half.
+
+The license file changed from MIT text to GPLv3 while presentation continued
+to say MIT. Data instructions retained older token-format descriptions after
+the reader changed. Those aren't reasons to guess at hidden intent. They're
+additional interfaces that drifted while the executable was evolving.
+
+[VISUAL 30: Four evidence strips, with examples: source paths inspected;
+blob/parent relationships checked; syntax checks; runtime outcomes unknown.
+Below, three active questions: stop/upload semantics, Engram transport
+expectations, installer helper delivery. Keep these concrete and compact.]
+
+NARRATOR:
+The reviews inspected historical source and performed limited syntax checks.
+They didn't train these models, run the installers, open the historical GUI,
+or test the live coordinator. So the record supports a detailed account of
+implementation and mistakes, not a measured claim about the model's quality
+or the network's success.
+
+The larger change in understanding is where the difficulty sits. The first
+client already has a transformer and an optimizer. Much of the subsequent
+work is making that loop fit memory, receive fresh data, finish on time,
+return its result, survive a backend, and remain launchable after installation.
+
+The costly wrong turns occur where those pieces meet: a new forward bypasses
+a component, an installer cleanup erases its environment, two clients count
+different work with the same field, a signal promises to save a contribution
+and reaches code that discards it.
+
+You can understand every function separately and still miss those failures.
+The summaries let us watch the contracts change around the functions.
+
+For the next episode, the most useful question is already written in the
+checkpoint: when this worker stops, does its work reach the coordinator?
+At commit five hundred and one, the code and its introduction give different
+answers. That's where we leave it.
+
+[SOUND: End sting. Picture holds on the two stop-behavior excerpts, then the
+checkpoint SHA. HOLD: 4 seconds. End.]
+
+
+APPENDIX — EDITOR'S SOURCES AND REPRODUCTION NOTES — NOT SPOKEN
+
+Primary narrative sources, all read for this script:
+  README.md
+  001-0101-first-client-and-public-face.md
+  0102-0201-crowdv1-and-changing-data-paths.md
+  0202-0301-engram-rounds-and-desktop-client.md
+  0302-0401-v05-direct-weights-and-installers.md
+  0402-0501-v1-memory-rocm-and-headless.md
+
+Ordinals, recorded dates, subjects, and full SHAs are in the five matching
+*-commits.tsv ledgers. progress.json establishes the authoritative boundary.
+The source log digest and the exact #1–#501 ledger prefix were independently
+checked while preparing this script. The notes checkout's application code
+is later than the checkpoint and supplies no historical capabilities here.
+
+Source retrieval:
+Run these read-only commands from the repository root, one directory above
+script.txt. They don't move either checkout or run historical application code.
+An editor can retrieve any additional excerpt with git show SHA:path.
+
+Scenes 1, 7, 12: Engram's two disappearances and gradient repair
+  git show 508251e:client.py
+  git show 6bb4f0a -- client.py
+  git show 9328a13:client.py
+  git show 41476ae -- client.py
+  git show f34cfea -- client.py
+  git show 5759c72:client.py
+  Compare the actual training helper with SotaGPT.forward at #226.
+  Compare _fwl and forward_features before/after #453. #488 explicitly sets
+  ENGRAM_ACTIVE=False. Its table placeholder does not restore forward usage.
+
+Scenes 2–3: Opening, first worker, public claims, demonstration metrics
+  git show da9db6f:README.md
+  git show ad90c31:client.py
+  git show c588840:easy_install.md
+  git show 4b84e91 -- README.md
+  git show d9ff433:docs/index.html
+  git show 1bc5998:docs/index.html
+  git show 2ad6956:docs/ARCHITECTURE.md
+  git show 518beb0 --stat
+  git show 20767ec --stat
+  First-client byte-range and unused configuration observations are in its
+  run_single_contribution caller as well as the dataset class.
+
+Scenes 4–5: Architecture, formats, data acquisition, memory policy
+  git show 9cdbcf3:client.py
+  git show 47295d1 -- client.py
+  git show e58970b -- client.py
+  git show 0bb3fe8:client.py
+  git show 8ffd3cd:client.py
+  git show b065b8e -- client.py
+  git show 12ea4d8 -- client.py
+  Parameter totals are source-shape arithmetic, not runtime measurements.
+  Extra embedding parameters: (151669 - 50257) * 1536 = 155768832.
+  502018560 + 155768832 = 657787392 base parameters.
+
+Scene 6: The short sparse experiment
+  git show -s --format=fuller bec13d7
+  git show -s --format=fuller 5cccbd2
+  git show bec13d7 -- client.py
+  git show 5cccbd2 -- client.py
+  Recorded author timestamp difference: 244 seconds, not a measured duration
+  of development, deployment, or usage. Dense raw base values at #222:
+  657787392 * 4 = 2631149568 bytes FP32; * 2 = 1315574784 bytes BF16.
+  “Energy” here is the sum of squared coordinate magnitudes. It does not
+  measure semantic quality; the 25% count cap can override the 99.99% target.
+
+Scenes 7–8: Global table, rounds, accumulation
+  git show 8e9e457:client.py
+  git show 1051a47:client.py
+  git show 3809771 -- client.py
+  git show 8f55066 -- client.py
+  git show ce23647 -- client.py
+  git show cb1305c -- client.py
+  git show 3e7dfd1 -- client.py
+  Table at #240: 227865 * 1536 = 350000640 parameters.
+  Combined declared total: 657787392 + 350000640 = 1007788032.
+  Hypothetical upload: 1315574784 * 8 / 10000000 = 1052.4598272 seconds.
+  This is 17.54 minutes at ideal constant rate, with no compression/overhead.
+
+Scenes 9–10: Parallel implementations, previews, transport, updater
+  git show --stat b723fcc
+  git show 9cfcf2d:client.py
+  git show b67bda8:client.py
+  git show e63f9d9:client.py
+  git show e274fba:client_nogui.py
+  git show 4455a14:client.py
+  git show 0527904:client.py
+  Rename identity was rechecked: b723fcc^:client.py and
+  b723fcc:client_nogui.py resolve to the same blob.
+  GUI localSteps counts micro-steps, CLI counts dense optimizer updates in
+  the documented parallel-client snapshots. Do not assume server weighting.
+
+Scenes 11–12: Installers, incomplete rewrites, placement
+  git show --stat 8ef5af3
+  git show 8640bc5 -- install.bat
+  git show 89554f6 -- install.sh
+  git show 115f64d -- install.bat
+  git show 74a0e0a -- install.sh
+  git show 38c5be2 -- client.py
+  git show a55f7da:client.py
+  git show 05294e4:client.py
+  git show fad46f1:client.py
+  git show 188ff2c:client.py
+  Exact restoration was rechecked: d21a0c2:client.py equals
+  38c5be2^:client.py, the #428 file. A separate exact tree restoration occurs
+  at #331 / ad75068, recovering #329 after #330's temporary CLI replacement.
+  AST-only checks performed for the script confirm #372, #459, #461 syntax
+  failures; #373 repair; #432 missing startup/HTML; #440 missing HTML; #473
+  missing _plan_placement definition; #488 supplies it; #501 parses.
+  These checks did not import or execute historical modules.
+
+Scene 13: Actual branch topology
+  git show -s --format='%h %p %s' 10c034e
+  git show -s --format='%h %p %s' 0d37cd4
+  git show -s --format='%h %p %s' c1a6e97
+  git show -s --format='%h %p %s' 80267da
+  git diff 80267da^1 80267da --stat
+  git diff 80267da^2 80267da --stat
+  #469 and #470 both parent from #468 / 1b7372f. Do not draw an edge from
+  #469 to #470. #472 combines client and installer branch work.
+
+Scene 14: Consolidation and unresolved checkpoint
+  git show 7b5f23b -- client.py
+  git show --stat bdfd829
+  git show 16ed989 -- client.py
+  git show 95a4db2:client.py
+  git show 95a4db2 -- docs/index.html
+  git show 243491e:docs/ARCHITECTURE.md
+  git show 7541159 -- docs/ARCHITECTURE.md
+  For the stop comparison use #501's opening docstring, run_headless's
+  _on_signal handler, and run_single_round_wrapper's “Skipping upload” branch.
+  Do not run a live round merely to obtain footage. Diagram the inspected
+  control flow and label it as source behavior.
+
+Primary educational references for the explanatory passages:
+  Next-token targets and causal-language-model training:
+  https://huggingface.co/learn/llm-course/en/chapter7/6
+  Autograd and the executed computation graph:
+  https://docs.pytorch.org/docs/2.15/notes/autograd.html
+  AdamW's first- and second-moment state:
+  https://docs.pytorch.org/docs/2.15/generated/torch.optim.AdamW.html
+  Activation checkpointing and recomputation:
+  https://docs.pytorch.org/docs/2.15/checkpoint.html
+  Mixed precision:
+  https://docs.pytorch.org/docs/2.15/amp.html
+  Gradient accumulation:
+  https://docs.pytorch.org/docs/2.15/notes/amp_examples.html
+  Transformer attention:
+  https://arxiv.org/html/1706.03762v7
+
+These live references support concept explanations, not a claim that the
+historical clients used this documentation version or every recommended
+practice. The repository snapshots remain the evidence for their behavior.
+Historical binary-image appearance is not described; proposed graphics are
+original explanations of source relationships and calculated quantities.
