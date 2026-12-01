@@ -275,54 +275,18 @@ statement and safety assertion. #386 adjusts site notes and health-indicator
 alignment; #387/#388 shorten installation explanations. These are documentation
 and presentation follow-ups, not evidence of new coordinator capabilities.
 
-## #392–#401: Installer compatibility, quoting, and final environment locations
+## #392–#430: Installer compatibility, continued in chapter five
 
-**October 7, 16:35–October 10, 23:10.** `4984a3d` (#392), under a misleading
-`fmt.Println` subject, changes Windows installation to uv-managed Python 3.11,
-tries CUDA 12.1 then 11.8 with CPU fallback, and moves PowerShell integration
-helpers into temporary script files. `73a757b` (#393) rewrites torch installation
-as goto branches and desktop integration as a subroutine, reducing batch-file
-parenthesis/echo interactions. #394 adds `uv venv --seed`, checks pip, and
-tries `ensurepip` when necessary. #395 fixes doubled-backslash path replacement
-and adds a torch/transformers compatibility warning.
-
-`0cddf8d` (#396), another “Hello”/“Goodbye” subject, adds an `amd-rocm` Windows
-choice, an AMD-hosted wheel URL, GPU-name heuristics, and a persistent
-`TRANSFORMERS_DISABLE_TORCH_CHECK` environment variable for DirectML. The URL,
-GPU support text, and proposed override are contemporary implementation choices,
-not independently verified vendor support facts. #397 repairs delayed expansion
-of the temporary requirements path inside a batch block.
-
-`8640bc5` (#398) makes a more substantial correction: create the Windows
-environment directly at its final location instead of moving it and rewriting
-files. It narrows the ROCm-name heuristic, emits filtered requirements as ASCII,
-reworks PowerShell helpers, generates a delayed external deletion command for
-uninstall, and scopes the DirectML environment variable to launchers instead of
-setting it persistently. `b07a14e` (#399) then removes that override mechanism,
-pins DirectML installs to `transformers>=4.45,<5.0`, and asserts that transformers
-recognizes torch before launch. It also checks for a DirectML device. Existing
-user environment changes from older installers are not automatically rolled
-back by the new installation path.
-
-`89554f6` (#400) applies the final-location environment approach to Unix,
-requires Python 3.10 or newer with a uv/Python 3.11 fallback, refines ROCm
-index selection, uses CPU for detected Jetson/aarch64 rather than generic CUDA
-wheels, pins transformers when detected torch is 2.0–2.4, and adds a linkage
-check. It quotes the Linux desktop command path and keeps the existing GTK/Qt
-fallback and OS integration. Installer labels now say v7, the Windows registry
-and macOS bundle say 0.7, but clients/version feed/README/site still say 0.5.
-Those differing strings do not establish a synchronized v0.7 application release.
-
-**#401 is empty:** `079a133` has exactly #400's tree despite its conditional-fix
-subject. Important installer questions remain. In particular, Unix `copy_tree`
-uses an rsync path that excludes `.venv`, but its no-rsync fallback deletes
-destination entries other than `.git` before copying. After #400, that includes
-the just-created final `.venv`, which the subsequent existence check requires.
-The uv fallback also lacks the Windows path's new `--seed`. These are source
-limits to follow, not historical bugs repaired by this review. `bash -n` passes
-for the reviewed installer milestones; that does not execute these branches.
+The canonical account of this sequence now appears in
+[chapter five](0402-0501-v1-memory-rocm-and-headless.md#392430-installer-compatibility-and-the-first-windows-rocm-experiment).
+It combines #392–#401 with the immediate quoting, AMD-detection, wheel-selection,
+and DirectML follow-ups through #430. Only #392–#401 were counted in this
+chapter's ledger; #402 onward remain in the next ledger.
 
 ## Handoff and verification
+
+**Earlier-pass record:** this describes the stop at #401. The current handoff
+is in [chapter five](0402-0501-v1-memory-rocm-and-headless.md#handoff-and-verification).
 
 Stopped at **#401, `079a1334a520ec19b9d31c45cecef7eb77fcc004`**, authored
 **2026-10-10T23:10:28+02:00**. Next is **#402,

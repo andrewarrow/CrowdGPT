@@ -1,0 +1,101 @@
+ordinal	sha	author_date	author	subject	tree_sha	changed_paths	summary_group
+402	e7bbe62cb8e5eb9c327f001f93f53fe8bd5d7df3	2026-10-10T23:13:23+02:00	Vxtzq	Update install.bat	088b41f5cd223c17b6cda2d3df15cf7def636189	M: install.bat	installer-compatibility
+403	842d5ef84a61ddc7da9478c4f0f878addc6ac1d6	2026-10-10T23:13:33+02:00	Vxtzq	Update install.sh	08ed70cc64cb9a5ff0682432c6f3dcf3ba301974	M: install.sh	installer-compatibility
+404	8f611d9ce75182485c7194106b3a8357141cc106	2026-10-10T23:50:00+02:00	Vxtzq	Update install.bat	b5bfaebfe839332365b83116c310e8b7e2d80a99	M: install.bat	installer-compatibility
+405	51b719a646ad83e41c76443f1460b8ea47b9e44c	2026-10-10T23:55:35+02:00	Vxtzq	Update install.bat	5bd6cd3526d6ded660ae7c32f2480a3600bc7018	M: install.bat	installer-compatibility
+406	1007788d2b8dcdaa2842e25d0eb02688aaa2af71	2026-10-11T00:00:08+02:00	Vxtzq	Update install.bat	4b587fc025e677d042f6a080d85d3db9fa159d23	M: install.bat	installer-compatibility
+407	a3c3fc82cdb8cc74b995a9f3300fc6af42070f86	2026-10-11T10:13:00+02:00	Vxtzq	Update install.bat	5e788b869cae4126a03fd6f4f431618920b25aaf	M: install.bat	installer-compatibility
+408	0d928c160991135319841f95a40588ec865c068f	2026-10-11T10:31:43+02:00	Vxtzq	Update README.md	7aaaf61034bcb324a16367ac98cfe757904d16d9	M: README.md	website-navigation-and-languages
+409	8f7890fcc884a60e0793a93ff02d4cdc2e9cda0f	2026-10-11T10:34:13+02:00	Vxtzq	Update index.html	596bdd321a832f473a66b7d2ee24a8b28bd084f9	M: docs/index.html	website-navigation-and-languages
+410	b389fd16a5d2c7547f0f40e0bad8e3691bfc193d	2026-10-11T11:12:43+02:00	Vxtzq	Update index.html	97a181823081e5547e3c18228972efc100b5fb25	M: docs/index.html	website-navigation-and-languages
+411	58a0a4b120ad7e11ba1657be8bbf17a61581836d	2026-10-11T11:23:22+02:00	Vxtzq	Update index.html	c406924471a7eec857abe2b181a4e6b03ee9fc9f	M: docs/index.html	website-navigation-and-languages
+412	4d00449f7313055e00872297d7ca1e8f2f940262	2026-10-11T12:07:34+02:00	Vxtzq	Add files via upload	e5c4bd88128a0bfaeb55a9035f01bb6a8536d2ea	A: docs/logo.jpeg	website-navigation-and-languages
+413	3fcb7df21c762f435446102aa7dd40a3ac6f8f38	2026-10-11T12:07:51+02:00	Vxtzq	Delete docs/test.png	b2397d41753dcfb635c67a39adebc8382e49e474	D: docs/test.png	website-navigation-and-languages
+414	988fd79c64e0de7a4ae91fa1613d152a1cc97f1f	2026-10-11T12:08:17+02:00	Vxtzq	Update index.html	9cde5ad3748f3d42770a53f49868519cad4f32fc	M: docs/index.html	website-navigation-and-languages
+415	780c159d61ead2144b00e1d3588ed1a5c3d370d9	2026-10-11T12:44:09+02:00	Vxtzq	Add files via upload	56b48cab0dc46e610c3ced5f093a6eff7a705980	M: docs/logo.jpeg	website-navigation-and-languages
+416	61ae235fcbf34d08e6f36e2fbac5c7457654d724	2026-10-11T12:48:57+02:00	Vxtzq	Delete docs/logo.jpeg	00e3898607fa463de01296028a79362e090d4c74	D: docs/logo.jpeg	website-navigation-and-languages
+417	34f251cd0d14bbbc559eabb00d5097ae9b4dbb6a	2026-10-11T12:49:27+02:00	Vxtzq	Add files via upload	56b48cab0dc46e610c3ced5f093a6eff7a705980	A: docs/logo.jpeg	website-navigation-and-languages
+418	f41da797928e08dfc0e58f9957aa7c2dec867f1e	2026-10-11T12:52:34+02:00	Vxtzq	Delete docs/greet.png	0552613a6dad89d2316b3e1e9170855f341277a9	D: docs/greet.png	website-navigation-and-languages
+419	23ebbfd8ef437817d71b5814c68bff2d0befe2ce	2026-10-11T13:15:07+02:00	Vxtzq	Update fmt.Println message from 'Hello' to 'Goodbye'	bfc9e228a2f1e078b7dc1d0ce86e255501414dcc	M: install.bat	installer-compatibility
+420	cd5087051e0543cd0d4f2409d4a84e249f331509	2026-10-11T14:05:51+02:00	Vxtzq	Update install.bat	bc563542e0d6199b4940ebd39edbb12e9986127f	M: install.bat	installer-compatibility
+421	0f1675ad33992033cfc6df6885a29eaba84aa3a0	2026-10-11T14:35:10+02:00	Vxtzq	Update install.bat	2ca638de17d35321dcb254e12abd4a0c9a124716	M: install.bat	installer-compatibility
+422	6e27d693af63bd139211b3265d8c76d0be76e7f6	2026-10-11T15:24:49+02:00	Vxtzq	Update install.bat	86869d5da8851dc1c8621f2e011de08b39b6e010	M: install.bat	installer-compatibility
+423	77dcfb9872b2f0c4a1cdc759c052ebbecfd3e0bd	2026-10-11T15:25:35+02:00	Vxtzq	Update install.bat	86869d5da8851dc1c8621f2e011de08b39b6e010	(no tree changes)	installer-compatibility
+424	9674afe1c4f74f8ef5111c83a0b6e10b7a781deb	2026-10-11T15:43:33+02:00	Vxtzq	Add files via upload	8a93d6ac38fbede2148c9197f4b8e6ac4046a359	A: docs/logo.png	website-navigation-and-languages
+425	a3a36d2548f653bcfaf757b97ceef17e0573456b	2026-10-11T15:43:56+02:00	Vxtzq	Delete docs/logo.jpeg	2525a70663a7be5e569e99d888c6b83449e672a5	D: docs/logo.jpeg	website-navigation-and-languages
+426	2536d3873767ba0629594177b96dca50c6e1eb4d	2026-10-11T15:44:09+02:00	Vxtzq	Update index.html	4b28dee70d3580b31b05bdeb7cd57b8a69c112ab	M: docs/index.html	website-navigation-and-languages
+427	7c2eaa1575bc1ac5a13a5cdd02e6458ce079af11	2026-10-11T16:10:46+02:00	Vxtzq	Update install.bat	1d2887dc5cb3e90b1f92c3f110b0b32329e1db4d	M: install.bat	installer-compatibility
+428	3d137de5c059b6b9682169a2d1bdca00a2f78131	2026-10-11T16:34:41+02:00	Vxtzq	Update install.bat	f29bca00183288d93836f98062faf57b5fffdfd6	M: install.bat	installer-compatibility
+429	38c5be2e2859f4d100680ec87f38f15c1a182ed3	2026-10-11T16:37:54+02:00	Vxtzq	Update client.py	8a4ecdf2b92f42be4bfafbece2a651dcdcb63cf6	M: client.py	gui-rewrites-and-restorations
+430	115f64d7496f61d8411f3cc3a7cdb11b1f8fbbaf	2026-10-11T17:03:17+02:00	Vxtzq	Update install.bat	cee2402d2f2744428213b71975094b3ad8f3438c	M: install.bat	installer-compatibility
+431	b244cf98eaf77b47645cd73e131c8bcb51587855	2026-10-11T17:04:11+02:00	Vxtzq	Update index.html	5cb203b9edacfb530936678a65d9a07b2936d6dd	M: docs/index.html	website-navigation-and-languages
+432	a55f7daf423dc649fb7168a78fb8b122f71e15cb	2026-10-11T19:40:28+02:00	Vxtzq	Update client.py	f0e63263a59f80bf58e6d4b42c985b5c29562900	M: client.py	gui-rewrites-and-restorations
+433	d21a0c24a8b3a044fd2a43a0134fe07c919f62ca	2026-10-11T19:52:08+02:00	Vxtzq	Update print statement from 'Hello' to 'Goodbye'	37f1cd4f5a0916adbed88376061446786227a307	M: client.py	gui-rewrites-and-restorations
+434	e55c6fa380070c05d556f8e3edfaacd1ad1506d3	2026-10-11T21:04:20+02:00	Vxtzq	Update client.py	f763e4c48093cdc3c4bea69f9bf38b90100d99b2	M: client.py	gui-rewrites-and-restorations
+435	79dc0ad0791556d82af0e528f14d1baa3b3e861f	2026-10-11T21:19:45+02:00	Vxtzq	Update tokenizer repository to Qwen3-0.6B	bbf8991e57ee2543ef80a0015aba47f87199b2fd	M: client.py	gui-rewrites-and-restorations
+436	6946a7401f6c6696011aec3669af3fd806a5e5d8	2026-10-11T21:26:13+02:00	Vxtzq	Improve exception logging with traceback details	b0d412c4537d8a71633dc61002279803c4f6d649	M: client.py	gui-rewrites-and-restorations
+437	420c9890722868f12e120915cf137e191b00f569	2026-10-11T21:31:45+02:00	Vxtzq	Simplify exception logging in client.py	bbf8991e57ee2543ef80a0015aba47f87199b2fd	M: client.py	gui-rewrites-and-restorations
+438	7375a18d7c94cd461dc6739d4c2790f4305b78b1	2026-10-11T21:36:23+02:00	Vxtzq	Refactor error handling and logging in client.py	b836124e06c55ed903e754d21a95b41d6588a6da	M: client.py	gui-rewrites-and-restorations
+439	1658dfecda47e7d63b428f49a215fc64f5e47b5a	2026-10-11T21:38:12+02:00	Vxtzq	Correct log emission for round cycle start	0ddcdb331b44032cfde14436cdca9e9abbabb0d0	M: client.py	gui-rewrites-and-restorations
+440	05294e4648727f80ace7cb784d96419e1f11a02a	2026-10-11T21:42:41+02:00	Vxtzq	Update print statement from 'Hello' to 'Goodbye'	6fea0ab23427d37b41e93656bf5ffce044fcc8f3	M: client.py	gui-rewrites-and-restorations
+441	3c842b35e92170b1274a12a9bf198c28004dd028	2026-10-11T21:47:04+02:00	Vxtzq	Update print statement from 'Hello' to 'Goodbye'	fa170d4d8898a2976281a16ccdbc54ef97c7523a	M: client.py	gui-rewrites-and-restorations
+442	d88724e75712693e30b2ce3626ede392a34be8ba	2026-10-11T21:58:09+02:00	Vxtzq	Update client.py	e1279397b1d6343214e0a708911eff246bb3b0ff	M: client.py	directml-and-v1
+443	8a54a07f1437efce1d57447fef87f77579092a84	2026-10-11T22:19:21+02:00	Vxtzq	Update client.py	314f5ee019f2f5728c30b92da2e27d1fb6354c1b	M: client.py	directml-and-v1
+444	86b8b38b341c6ea7f936b91726bfbe6bee3dacc8	2026-10-11T22:28:32+02:00	Vxtzq	Update client.py	8f66869c7d3dc730d8ca23b25ef4a50cd962955c	M: client.py	directml-and-v1
+445	1bd954367f8919d1fdca3d319c27895f16c12004	2026-10-11T22:39:38+02:00	Vxtzq	Upgrade CrowdGPT GUI Client to version 0.10	7a79c60bd94b1f653da7f8054ec65068d7c42e61	M: client.py	directml-and-v1
+446	c6177da41b4fd0c89a22795cc7857d50c462037d	2026-10-11T22:48:48+02:00	Vxtzq	Bump client version to 0.11 and improve backend handling	453c2ae26d694cf65774baaf067db6c7d980fb00	M: client.py	directml-and-v1
+447	8b0922fe226c07c8683630408ebe9e941f546532	2026-10-11T22:58:30+02:00	Vxtzq	Update client version to 0.12 with backend selector	bd8a283d7752bc11887a629ab089d7e2c5dc9d02	M: client.py	directml-and-v1
+448	20104c5e7b5a5fb605ca2e5fb73f767516101ca5	2026-10-12T10:29:57+02:00	Vxtzq	Update version number to 0.12	4a5e782e5a792e09f6b307e27898fa59109f99f3	M: docs/version.txt	directml-and-v1
+449	cf71dc6dd9c6335fca8bf22dd8f0a4a425cfe4b3	2026-10-12T10:31:31+02:00	Vxtzq	Update version from v0.5 to v1 in README	d67b54a1fcac2a9869609a53e502a19b3927ceec	M: README.md	directml-and-v1
+450	7a61b40155986acaad68ac04b48546ce43c8dcc5	2026-10-12T10:46:04+02:00	Vxtzq	Update version number to 1	f63eb60b84a50857f2c842e9b77b47f142ff66c1	M: docs/version.txt	directml-and-v1
+451	7b4ebc375c3eda33df48b10daf379c20bc375aa1	2026-10-12T11:13:48+02:00	Vxtzq	Update client.py	ce34bcc065ca15d291a608e4f6b68c85e8a36696	M: client.py	directml-and-v1
+452	9900efed98273663e8e07cd2a3db65b471429edb	2026-10-12T12:54:02+02:00	Vxtzq	Update version to CrowdGPT GUI Client v2	af5f75de106b011465cb8dddfda95b0e09d2cca8	M: client.py	directml-and-v1
+453	f34cfead1a3440d0b7e23dcaa3f761ce5ca2b16b	2026-10-15T18:20:47Z	Vxtzq	Upgrade CrowdGPT GUI Client to version 3	f96cb9a5eae09690371e93cefa565cf9f78b788d	M: client.py	memory-placement-and-cache
+454	f519db941f60eb65d263b9b5d4f10c6be7b8c799	2026-10-15T18:21:16Z	Vxtzq	Update client version from 3 to 1	e612c7c250b2a242e54b843fb8b627e630f94963	M: client.py	memory-placement-and-cache
+455	b913512bd6f676d176162a0a8a6703209efed4dd	2026-10-15T18:43:21Z	Vxtzq	Fix device normalization in forward_features method	1a397f7e6ebea9219d860b48bfa9a68afe3c3bf7	M: client.py	memory-placement-and-cache
+456	65c2facfcc1738b1e2c2f7b4736e97e8688dfc78	2026-10-15T21:09:26+02:00	Vxtzq2	Update install.bat	4805e8f781c70535a4977ba775902bdacf5c9b7d	M: install.bat	windows-bootstrap-and-dependencies
+457	ee843d8762706a6aad61b8abff43cfdca0e95595	2026-10-15T21:42:12+02:00	Vxtzq	Merge pull request #5 from Vxtzq2/patch-1	4805e8f781c70535a4977ba775902bdacf5c9b7d	M: install.bat	windows-bootstrap-and-dependencies
+458	0c47430cbc3a9d92a1c4d305703ced2d88790686	2026-10-15T22:56:22+02:00	Vxtzq	Enhance icon rendering and handling in client.py	3f98e86c8732e8f97c7a4368caafe46aa22c83f0	M: client.py	memory-placement-and-cache
+459	779d45cf309ffd276d8837cef13253a93195a245	2026-10-16T20:57:03+02:00	Vxtzq	Update client.py	83cb070e809c0f33634d45ffd7546b800f01227e	M: client.py	memory-placement-and-cache
+460	a5ef9181519b5f52c59815eb451bc42822a236f8	2026-10-16T21:45:10+02:00	Vxtzq	Update client.py	3c8c9a883a2adba6a95948c44b43e1763cddf41a	M: client.py	memory-placement-and-cache
+461	72feb56bb750c8525d76e5a6df46bd1225210cb1	2026-10-16T23:10:41+02:00	Vxtzq	Implement cache pruning for disk usage management	f2cd6a0680a6f7994e75be786df7e417d28cd5b7	M: client.py	memory-placement-and-cache
+462	fb0de5e128651c2ae91b9bf59bd61debac1453a7	2026-10-17T13:30:13+02:00	Vxtzq	Update install.bat	21de47e7dbaecc97c9466d89fc9f83e7f15c8803	M: install.bat	windows-bootstrap-and-dependencies
+463	b2cf6c5f3f838ef0250ebbde916b9c1093dbec27	2026-10-17T13:37:41+02:00	Vxtzq	Update requirements.txt	570c482c72ae24f2b791f6dd37b0d3a76c338f78	M: requirements.txt	windows-bootstrap-and-dependencies
+464	52664ea7eacf21001ed839e17698359da1f9a3f7	2026-10-17T13:37:49+02:00	Vxtzq	Update install.bat	4073a7a31ab6e97636d7848a41190c9466974cb8	M: install.bat	windows-bootstrap-and-dependencies
+465	bf670a3e76321f226ea76b9b87dd4de90f11ffad	2026-10-17T18:51:36+02:00	Vxtzq	Update client.py	d9d5ee029c58e244aebd2224a507798477a17688	M: client.py	memory-placement-and-cache
+466	fad46f185e30d320448be2c6aa77fb1a7222e70e	2026-10-18T17:43:43+02:00	Vxtzq	Update client.py	67bcd17cb1f034f9eb37528f35fdf6a6bac13371	M: client.py	memory-placement-and-cache
+467	352f84f4953e962084f5d3c571b3ad7fa945cdec	2026-10-18T17:48:43+02:00	Vxtzq	Update client.py	b087a855ff8cf0c93ef6447452ce08bb7b7c0c43	M: client.py	memory-placement-and-cache
+468	1b7372faad59dac3022453bbabab8189314564b8	2026-10-18T17:50:47+02:00	Vxtzq	Update motd.txt	2148490aeace7053740bfd9992b474878851515a	M: docs/motd.txt	memory-placement-and-cache
+469	10c034e4dd28e5dd8543256e67544e95141f44eb	2026-10-18T23:03:31+02:00	blaich	Enhance ROCm support and memory management	c67900907c051f0edebf7509c80ee8a7f8d3ebed	M: client.py	rocm-integration-and-vram
+470	0d37cd43547cd37b234ddee659a0dcb923f2168a	2026-10-18T23:04:18+02:00	blaich	rocm	1dc68ea989e210678bbd8cfb076352712e4034fa	M: install.bat	rocm-integration-and-vram
+471	c1a6e9700b8a393fdbe22b5310d90fb7e19747df	2026-10-18T23:07:11+02:00	Vxtzq	Merge pull request #9 from blaich499/patch-1	c67900907c051f0edebf7509c80ee8a7f8d3ebed	M: client.py	rocm-integration-and-vram
+472	80267daa86e2787833af1e2a8bc658873356afe2	2026-10-18T23:08:49+02:00	Vxtzq	Merge pull request #8 from blaich499/patch-2	bd71b4e1ff8b96e446f1a4ca0d94f179ecff201b	M: install.bat	rocm-integration-and-vram
+473	188ff2c811c88826fd01227d9e56f0ca52fde82b	2026-10-18T23:15:06+02:00	Vxtzq	Update client.py	71e292f68124b6c930ffc9af10f68dd1ce0edad2	M: client.py	rocm-integration-and-vram
+474	01b1e8f5a3dab0486b847cc369fd6a4c64a90271	2026-10-18T23:29:54+02:00	Vxtzq	Add files via upload	dd4cffdf6c65d930fb841ec2ff4ec2767d2f1930	A: docs/architecture.jpeg	architecture-illustration
+475	b8e0d2fae0d54471792ee76aaa898437f58c5f4f	2026-10-18T23:31:27+02:00	Vxtzq	Update ARCHITECTURE.md	81c43d90284765a515db805172fe849e358d4c5d	M: docs/ARCHITECTURE.md	architecture-illustration
+476	256bb49b04ec309c73abd04bf60b07e652357b60	2026-10-18T23:42:54+02:00	Vxtzq	Delete docs/architecture.jpeg	65f7f2fb797866e6a1eee34286ddd89d4bb276d1	D: docs/architecture.jpeg	architecture-illustration
+477	8cb30386bc4d64044cb9a7a3e127c2f0b6722fcc	2026-10-18T23:43:08+02:00	Vxtzq	Add files via upload	be59ab8eaf6bf3b91aab0cb0d398669953b7f2d8	A: docs/architecture.jpeg	architecture-illustration
+478	96accd3aee805982df0cae1e813163fb5321e736	2026-10-18T23:43:55+02:00	Vxtzq	Delete docs/architecture.jpeg	65f7f2fb797866e6a1eee34286ddd89d4bb276d1	D: docs/architecture.jpeg	architecture-illustration
+479	251710a08f225d220b6c713a00c79eed44ae10f9	2026-10-18T23:44:11+02:00	Vxtzq	Add files via upload	be59ab8eaf6bf3b91aab0cb0d398669953b7f2d8	A: docs/architecture.jpeg	architecture-illustration
+480	b16daeeef8b907501a38ed32d0b553740c309cd4	2026-10-18T23:44:25+02:00	Vxtzq	Delete docs/architecture.jpeg	65f7f2fb797866e6a1eee34286ddd89d4bb276d1	D: docs/architecture.jpeg	architecture-illustration
+481	98000361552f503ba4a15ab9e34b32c44b128ef3	2026-10-18T23:45:29+02:00	Vxtzq	Add files via upload	02ee269c03554e43d88942b918a41c3fd5df32da	A: docs/diagram.jpeg	architecture-illustration
+482	8c1921a1da3d72ded3b9492763814522efe391a4	2026-10-18T23:45:46+02:00	Vxtzq	Update ARCHITECTURE.md	9b5609ca92a1be90dd5e18d2996628a0958bc3d2	M: docs/ARCHITECTURE.md	architecture-illustration
+483	7541159799d536202617bb70b7060deba424c000	2026-10-18T23:46:31+02:00	Vxtzq	Update ARCHITECTURE.md	ff6425c4ce64fed158c7a504df0398e5f3bd4015	M: docs/ARCHITECTURE.md	architecture-illustration
+484	75eda58355cdede7b8368ddc4cc0ed3b0c7fccd7	2026-10-18T23:47:15+02:00	Vxtzq	Update ARCHITECTURE.md	a228ddf8fb564baced856e6d48426c57cf6a0f77	M: docs/ARCHITECTURE.md	architecture-illustration
+485	ec79bf60299292ebb34422d3b6d0c3a2b306dbd4	2026-10-18T23:52:51+02:00	Vxtzq	Update ARCHITECTURE.md	e7b7d5b92a30c84a96fef4a06ae009fe5aefc889	M: docs/ARCHITECTURE.md	architecture-illustration
+486	ceacd23b0f7e119c81fb0cfedb2fd2c6cbde34d3	2026-10-18T23:53:03+02:00	Vxtzq	Update ARCHITECTURE.md	6f7056e876ea8e7b78594ba218fb0223819d84b3	M: docs/ARCHITECTURE.md	architecture-illustration
+487	b49468ec70ebd387b5780ad43e538dfd4a288f69	2026-10-18T23:53:15+02:00	Vxtzq	Add files via upload	df18e19316aea1ab1dc23fa7c4e01c110980c34a	M: docs/diagram.jpeg	architecture-illustration
+488	5759c7246025e908dabff0bee452bea872f42e97	2026-10-18T23:54:03+02:00	Vxtzq	Update client.py	0c1bd8b0172999727e4e70f3d75f523f91ef4c3b	M: client.py	rocm-integration-and-vram
+489	df3baf9a3b31dfcc6fbbf100c20eaf4bfd6c739b	2026-10-19T00:02:40+02:00	blaich	Update ROCm support	bf8cdf2b1625c886a075986fdd2b11b6f6e87869	M: client.py	rocm-integration-and-vram
+490	f8d40f32effa0b92e9376c6ffaf9ad7fe2e385ac	2026-10-19T00:03:39+02:00	blaich	Update ROCm support	122a9cd4ba9c4c330b2d8f8bbc50d380f1e510f8	M: install.bat	rocm-integration-and-vram
+491	bf530d732b5be324b2f97b03cc6186f6872656e9	2026-10-19T00:04:06+02:00	blaich	Update ROCm support	d0c0cd80dbb4eebc9b8ebae084fecfab6a4ca77f	A: detect_amd_gpu.ps1	rocm-integration-and-vram
+492	b9b1720e547a076faa18f3ebdc5a16ca37712c80	2026-10-19T00:06:59+02:00	Vxtzq	Merge pull request #11 from blaich499/patch-1	d0c0cd80dbb4eebc9b8ebae084fecfab6a4ca77f	M: client.py; A: detect_amd_gpu.ps1; M: install.bat	rocm-integration-and-vram
+493	2f492c859a89ce80378b035b2a1bca49dd336b72	2026-10-19T00:15:47+02:00	Vxtzq	Update index.html	7b64a176f851af61aa588131f87a63a3d5e7d097	M: docs/index.html	website-navigation-and-languages
+494	74a0e0a4fc348cdc801ea24f9457e5dc71f58735	2026-10-19T00:31:06+02:00	Vxtzq	Update install.sh	2919104d9bc6225fab071c9770ef413d34da90b1	M: install.sh	unix-provenance
+495	7b5f23b52b5074e2855e5b1087439cd7d2ef9717	2026-10-20T10:11:36Z	Vxtzq2	Update client.py	d8d0deb2365aa0f3c24562aad3e6be9e662bb3cf	M: client.py	unified-headless-client
+496	51871d0a497c1bcbe2536b40b2ff5e4b5ee49f2b	2026-10-20T12:12:52+02:00	Vxtzq	Merge pull request #12 from Vxtzq2/patch-4	d8d0deb2365aa0f3c24562aad3e6be9e662bb3cf	M: client.py	unified-headless-client
+497	bdfd829fd4de707f6f4b363c43cab20458918f8a	2026-10-20T12:13:20+02:00	Vxtzq	Delete client_nogui.py	376eae46057139e4846831975620fb91fa5e4ae9	D: client_nogui.py	unified-headless-client
+498	16ed9896e2cd247941946907b01b827f9ba4c37b	2026-10-20T12:23:51+02:00	Vxtzq	Update client.py	c4b0f58b61b50dd944282810197760b2dd1a551e	M: client.py	unified-headless-client
+499	1a65563a1151e7a6f003f6c5fde1bdfefff269d7	2026-10-20T12:27:36+02:00	Vxtzq2	Update README.md	ab7213599eb17f50dd2b1866cfb1e764109db183	M: README.md	unified-headless-client
+500	0c0b07736c7fbc66a3b64a3ec43b4daf8f5c19f3	2026-10-20T12:28:33+02:00	Vxtzq	Merge pull request #13 from Vxtzq2/patch-5	ab7213599eb17f50dd2b1866cfb1e764109db183	M: README.md	unified-headless-client
+501	95a4db208389a24482bea71317f29c0eb38da9de	2026-10-20T12:30:11+02:00	Vxtzq	Update PowerShell command to use curl	2c9d6998e7b7800a4bbaff8dba24639b3d2d1538	M: docs/index.html	unified-headless-client
